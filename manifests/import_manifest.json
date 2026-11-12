@@ -1,0 +1,117 @@
+{
+  "source_workspace": "scope",
+  "import_date": "2026-11-11",
+  "files": [
+    {
+      "source": "v3/eval_v3_20261019/answer_scoring.py",
+      "destination": "src/scoring.py",
+      "sha256": "0e6f74113513e685280743bca38ecf5deee98826026f001a67c5129eee212b16",
+      "source_sha256": "f1e103d2a3a8fe4dc8815ed3dbf56f8c1a0ce1742e03200253e695c80e6f4b7c",
+      "transformation": "DiRoEx portability refactor; preserved prompt/scoring rules and moved reusable production helpers"
+    },
+    {
+      "source": "v3/eval_v3_20261019/tokenizer_manifest.json",
+      "destination": "manifests/tokenizer_manifest.json",
+      "sha256": "939272c737c77d4c42788c99af655ec45ca623009dcee8d7b8ea3c10099fadb9",
+      "source_sha256": "3f48f76966acf2687ec4688d2512f697c6709dc14019ee8457aa56f1b70fdc90",
+      "transformation": "Namespace/documentation normalization and removal of machine-specific path metadata"
+    },
+    {
+      "source": "v3/eval_v3_20261019/campaign_exposure_20261006.json",
+      "destination": "manifests/campaign_exposure_20261006.json",
+      "sha256": "0994fd8735d2ccab071a6510f9ea3818e43f2d82b98f3bafc95d86c16f93761d"
+    },
+    {
+      "source": "results/eval_v3/fidelity_exploration_ablation.json",
+      "destination": "results/source/qwen_exploration.json",
+      "sha256": "6ca93db3c17003eedb603418d84c749277e90900cde2a105904844ff8c6296e0"
+    },
+    {
+      "source": "results/llama2_eval_20261101/analysis/fidelity_exploration_llama2.json",
+      "destination": "results/source/llama_exploration.json",
+      "sha256": "e495b62b9fc81a659d4c6df69374070c48f7acd8d890c105a9598672fc7b1be8"
+    },
+    {
+      "source": "reports/tables_both_arms_20261102/non_omission_measures.csv",
+      "destination": "results/reference_tables/non_omission_measures.csv",
+      "sha256": "065192e046440539dc431789f676802912b3d9be0eef945f33d48b74e6f1b0aa"
+    },
+    {
+      "source": "explainet/training/__init__.py",
+      "destination": "src/prompting/__init__.py",
+      "sha256": "044db7382bd341a273a0e07ab0d076da22d8678126e2eeec4f965329c340cf11",
+      "source_sha256": "6ee2f68ab33c447e42a86179a1b024965dd0eb1bd281f69cf27de239b3d265c7",
+      "transformation": "DiRoEx namespace and terminology normalization",
+      "source_scope": "Historical external project path; not relative to the DiRoEx repository"
+    },
+    {
+      "source": "explainet/training/config.py",
+      "destination": "src/prompting/config.py",
+      "sha256": "6ba7cc3f9aae4b4c7027f14ad71b96f57623f6120e9fcdc5fb1e3c101f66d69a",
+      "source_sha256": "75dfac6f2057a7a3700a4df9f1300f68b02887ac9b135cbcc37e6056e70c1f13",
+      "transformation": "DiRoEx namespace, portable paths and flattened prompting package; original prompt text preserved",
+      "source_scope": "Historical external project path; not relative to the DiRoEx repository"
+    },
+    {
+      "source": "explainet/training/generate_qa.py",
+      "destination": "src/prompting/generate_qa.py",
+      "sha256": "384535ba9ee2784f6be6cbc56684040d922b9b96689b73cfbae9b8455d0cb5c4",
+      "source_scope": "Historical external project path; not relative to the DiRoEx repository",
+      "source_sha256": "1e0d22276386d4e0da8a768e9ce3dd1964885eec154b0269366157cb5e1ba7cd",
+      "transformation": "DiRoEx portability refactor; preserved prompt/scoring rules and moved reusable production helpers"
+    },
+    {
+      "source": "explainet/training/fewshot_loader.py",
+      "destination": "src/prompting/fewshot_loader.py",
+      "sha256": "9a10e5b7fae0fdd63b3a392398ef3dc02c3cac0bc9db039c10fdf5358602e568",
+      "source_scope": "Historical external project path; not relative to the DiRoEx repository",
+      "source_sha256": "dcaadace53c3758fe80ddc82189d3001c47e65d2bde1a674ef8343783bb3340f",
+      "transformation": "DiRoEx namespace, portable paths and flattened prompting package; original prompt text preserved"
+    },
+    {
+      "source": "explainet/training/format_dataset.py",
+      "destination": "src/prompting/format_dataset.py",
+      "sha256": "0b0bc823cbb6669083bf5cb27e0b6acfd78fd1a718b05ca04ecd88b5b29725ae",
+      "source_sha256": "4b9803529869a4f9fc4acffff1a23621ee287932a9291bff8b7bfd21751aac37",
+      "transformation": "DiRoEx portability refactor; preserved prompt/scoring rules and moved reusable production helpers",
+      "source_scope": "Historical external project path; not relative to the DiRoEx repository",
+      "additional_sources": [
+        {
+          "source": "code/rebuild_dataset_v2.py",
+          "sha256": "cfc767642c13644fb84c8472cbfb2641a3bf890ac12d8aac9682c0255b3b2e0d",
+          "symbols": [
+            "SPLITS",
+            "canonical",
+            "digest",
+            "balanced_indices"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "explainet/training/episode_truncator.py",
+      "destination": "src/prompting/episode_truncator.py",
+      "sha256": "0d5be53a0970613fa551c883a29d34e8552fac46f91dca8e1f15a6dd7b5761c9",
+      "source_scope": "Historical external project path; not relative to the DiRoEx repository",
+      "source_sha256": "5e83f91925b13855f721d48fce513281122fcf01f73c57b3c42cc56a9b692a9c",
+      "transformation": "DiRoEx namespace, portable paths and flattened prompting package; original prompt text preserved"
+    },
+    {
+      "source": "explainet/training/vllm_wrapper.py",
+      "destination": "src/prompting/vllm_wrapper.py",
+      "sha256": "2703890401e7cfecd69cf8c2817f3aff76da5306c0ef7106344f9a5664c23748",
+      "source_sha256": "600c3df1f49e3ce3725e9440737ddb46790fab17192fd29e828e03dde90bfa6d",
+      "transformation": "DiRoEx namespace, portable paths and flattened prompting package; original prompt text preserved",
+      "source_scope": "Historical external project path; not relative to the DiRoEx repository"
+    },
+    {
+      "source": "explainet/fewshot_qa_final.txt",
+      "destination": "src/prompting/fewshot_qa_final.txt",
+      "sha256": "6d752761c3bcaacf6d674545dd27eb5d6eaf1ce03bb266bbb851cbc0d59f1885",
+      "source_sha256": "c9e125eb60cc08f0c260337911c6a33686d748d900e0712dcdb7a2c24d3da153",
+      "transformation": "DiRoEx namespace and terminology normalization",
+      "source_scope": "Historical external project path; not relative to the DiRoEx repository"
+    }
+  ],
+  "purpose": "Repository packaging inventory created on 2026-11-11; verifies current file integrity, not experiment chronology or scientific validity."
+}

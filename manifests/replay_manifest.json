@@ -1,0 +1,332 @@
+{
+  "archive": "data/score_replay.tar.gz",
+  "sha256": "ae105ca586fa41fc0d4e340fa00a5ab9079ec3abaabd5f02bdb69032d524093e",
+  "files": [
+    {
+      "path": "controls/ablation/cause_marked/answers.jsonl",
+      "bytes": 1133508,
+      "sha256": "8cd432ccbf6b32e2a1af8753247835038074d7c0e5a65c68d870608def942b2e",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/controls/ablation/cause_marked/answers.jsonl"
+    },
+    {
+      "path": "controls/ablation/cause_steps_only/answers.jsonl",
+      "bytes": 1161148,
+      "sha256": "5b54a6569373c2a7699d181bb882ecb8c491ab2edfefe4fb494caacad226c03b",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/controls/ablation/cause_steps_only/answers.jsonl"
+    },
+    {
+      "path": "controls/ablation/seed43/answers.jsonl",
+      "bytes": 1148923,
+      "sha256": "4208d233b2539beca0347f7334d9bdcdd3e93374ac3a7e3c26ae2d226d1caaca",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/controls/ablation/seed43/answers.jsonl"
+    },
+    {
+      "path": "controls/ablation/seed44/answers.jsonl",
+      "bytes": 1163517,
+      "sha256": "b9cd3197daa815da468fb14dc3c69326ab1992019339bdaa8ee1b2471c3a9469",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/controls/ablation/seed44/answers.jsonl"
+    },
+    {
+      "path": "controls/main/cause_marked/answers.jsonl",
+      "bytes": 1371916,
+      "sha256": "f51997ce22278d735bd5e61b86da33fa6f43e60981e02ef656db97af6b96ef13",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/controls/main/cause_marked/answers.jsonl"
+    },
+    {
+      "path": "controls/main/cause_steps_only/answers.jsonl",
+      "bytes": 1451222,
+      "sha256": "74c779a4ce8848ba912d90c0dbf9a53584d494a86ec77f6ed92788be57e9d569",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/controls/main/cause_steps_only/answers.jsonl"
+    },
+    {
+      "path": "controls/main/seed43/answers.jsonl",
+      "bytes": 1460302,
+      "sha256": "56d573f77a9d58571981a9135c96e61af5ca5cf93e515f6d9ce72574c224d892",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/controls/main/seed43/answers.jsonl"
+    },
+    {
+      "path": "controls/main/seed44/answers.jsonl",
+      "bytes": 1457418,
+      "sha256": "f699b154ef8d0530c2c245eb98d86ed9a9268b2ba077f3882def9f0de05b4d03",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/controls/main/seed44/answers.jsonl"
+    },
+    {
+      "path": "injections.jsonl",
+      "bytes": 152340,
+      "sha256": "5a3d260e270354e070fde992c8e75f4649fa23419903ba982b268e5f2457b8b0",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/injections.jsonl"
+    },
+    {
+      "path": "injections_ablation.jsonl",
+      "bytes": 411556,
+      "sha256": "a2fa9e5da79c47803f911a02d2990ebbb3d07c0a60296a3c2183a205cdbaee4b",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/injections_ablation.jsonl"
+    },
+    {
+      "path": "injections_stale.jsonl",
+      "bytes": 38602,
+      "sha256": "bb489085921059356b9c2427058e735628da307660e4caf8e98c28ae5004fcc8",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/injections_stale.jsonl"
+    },
+    {
+      "path": "llama/ablation/falcon05/answers.jsonl",
+      "bytes": 716622,
+      "sha256": "07b4f5a3179367d518ad28ec6cc0ddbbb9820e3ce06a73b60740dd3ba2ad0628",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/ablation/falcon05/answers.jsonl"
+    },
+    {
+      "path": "llama/ablation/falcon15/answers.jsonl",
+      "bytes": 712622,
+      "sha256": "9d7215f10858494d2f7860a5fb80bcc04a7e98f8f0dd5a42f196e9b624193343",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/ablation/falcon15/answers.jsonl"
+    },
+    {
+      "path": "llama/ablation/falcon15deep/answers.jsonl",
+      "bytes": 743742,
+      "sha256": "5ed41f59dbbc66155154b11e03aa6641ee3a02d0222a18e1987ebd981b1a4423",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/ablation/falcon15deep/answers.jsonl"
+    },
+    {
+      "path": "llama/ablation/falcon3/answers.jsonl",
+      "bytes": 711697,
+      "sha256": "efd8dcbe8deddea224605483d1a7fa4f4bb5a3c46e8564bb422a117ae592b85e",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/ablation/falcon3/answers.jsonl"
+    },
+    {
+      "path": "llama/ablation/llama1/answers.jsonl",
+      "bytes": 726480,
+      "sha256": "7515ad5c5dd6f00be9bab2a3fa9d2fa626ba6af6cbf5d2fba22091103ddee538",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/ablation/llama1/answers.jsonl"
+    },
+    {
+      "path": "llama/ablation/llama3/answers.jsonl",
+      "bytes": 767702,
+      "sha256": "d65501895b93269c0a551a807c72a04faf77d8b0a17714a67a350f6d6b176242",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/ablation/llama3/answers.jsonl"
+    },
+    {
+      "path": "llama/ablation/qwen06/answers.jsonl",
+      "bytes": 717081,
+      "sha256": "c312622dc6d733619c8c7429fc5661c4dfe9ca38ad1a693380e67a995390ed73",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/ablation/qwen06/answers.jsonl"
+    },
+    {
+      "path": "llama/ablation/qwen17/answers.jsonl",
+      "bytes": 708470,
+      "sha256": "d225c89e87d31021752985aa183ccce2bfc1345c836da0cc137ca375643fc254",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/ablation/qwen17/answers.jsonl"
+    },
+    {
+      "path": "llama/ablation/qwen4/answers.jsonl",
+      "bytes": 700788,
+      "sha256": "967395605bb0f71bfd8c9d61a2dff1ce38f0e6d97c9ab3a6c2c828fca557fc1d",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/ablation/qwen4/answers.jsonl"
+    },
+    {
+      "path": "llama/ablation/teacher/answers.jsonl",
+      "bytes": 588691,
+      "sha256": "2ac2e92f5c9e44f4d013efecb647ec6b2da22748ede8e11004d2c1b9d4c3329b",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/ablation/teacher/answers.jsonl"
+    },
+    {
+      "path": "llama/main/falcon05/answers.jsonl",
+      "bytes": 965700,
+      "sha256": "7b2327673d422d555ef91e65ebfc202a72c54534cb7ebe78f7f54d35ce66cfe0",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/main/falcon05/answers.jsonl"
+    },
+    {
+      "path": "llama/main/falcon15/answers.jsonl",
+      "bytes": 942216,
+      "sha256": "6a074bc8c84940e37af83fec8a7912d68d430be04cfdd97886bdc601c519910d",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/main/falcon15/answers.jsonl"
+    },
+    {
+      "path": "llama/main/falcon15deep/answers.jsonl",
+      "bytes": 905080,
+      "sha256": "b8829924cd5848b11971eefadbc0a85fcf9d36c87cf10e3ea20c963ac0583762",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/main/falcon15deep/answers.jsonl"
+    },
+    {
+      "path": "llama/main/falcon3/answers.jsonl",
+      "bytes": 911316,
+      "sha256": "fec1daea4c73a367d3f67864647d2c4fba871c530e435bcf7f81df72ea2d3e94",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/main/falcon3/answers.jsonl"
+    },
+    {
+      "path": "llama/main/llama1/answers.jsonl",
+      "bytes": 955763,
+      "sha256": "bc6aa4c5765a8600fba2d83b4e33e1754da91c12369add331684533090242650",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/main/llama1/answers.jsonl"
+    },
+    {
+      "path": "llama/main/llama3/answers.jsonl",
+      "bytes": 971429,
+      "sha256": "dd2cd8001606f5eb264d5267ef8a97057b8f37eb9060c562e68897b9747abd90",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/main/llama3/answers.jsonl"
+    },
+    {
+      "path": "llama/main/qwen06/answers.jsonl",
+      "bytes": 940966,
+      "sha256": "8f559a1c4a6d4beebc9ce2173b1b6c460789968051fb5ff72f8ca616d2f3dd46",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/main/qwen06/answers.jsonl"
+    },
+    {
+      "path": "llama/main/qwen17/answers.jsonl",
+      "bytes": 937883,
+      "sha256": "5a6cdbb7331a352ec6231f0db5ab704cbcdd66ac8ad95b272f5865cec19df7da",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/main/qwen17/answers.jsonl"
+    },
+    {
+      "path": "llama/main/qwen4/answers.jsonl",
+      "bytes": 887315,
+      "sha256": "8479db9e1d9f6014e4587266e620355cf4f95d59880a84392bcb77c2dc1abe7a",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/main/qwen4/answers.jsonl"
+    },
+    {
+      "path": "llama/main/teacher/answers.jsonl",
+      "bytes": 817989,
+      "sha256": "9ec969b0be213d9eae15a329a98ba5f843e731fa7fadfe414aa38a179ab72a1b",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/llama/main/teacher/answers.jsonl"
+    },
+    {
+      "path": "native_test.jsonl",
+      "bytes": 89672,
+      "sha256": "527494573cca4129a07a9a473bf898fd65d9ec25ad1cf9484a7980de5b42154c",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/native_test.jsonl"
+    },
+    {
+      "path": "qwen/ablation/falcon05/answers.jsonl",
+      "bytes": 1078226,
+      "sha256": "91f2e0440f0ce860f135d3fd69355be455f74572d72a4868fda2ff9c94468ce8",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/ablation/falcon05/answers.jsonl"
+    },
+    {
+      "path": "qwen/ablation/falcon15/answers.jsonl",
+      "bytes": 1110430,
+      "sha256": "502384fcb5086035d66617946c0f564a2ec2758a7983ca849246b2c2eee200dc",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/ablation/falcon15/answers.jsonl"
+    },
+    {
+      "path": "qwen/ablation/falcon15deep/answers.jsonl",
+      "bytes": 1111716,
+      "sha256": "b112383f04b6b0f14f97475d7ad2c3fb7d5dc3fcb6fc428d45c7b95c29c8498f",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/ablation/falcon15deep/answers.jsonl"
+    },
+    {
+      "path": "qwen/ablation/falcon3/answers.jsonl",
+      "bytes": 1102269,
+      "sha256": "a724164f0aeabfd551d254841d319247373ab7a8c8531edef10c6d57dc7e965b",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/ablation/falcon3/answers.jsonl"
+    },
+    {
+      "path": "qwen/ablation/llama1/answers.jsonl",
+      "bytes": 1115934,
+      "sha256": "33963e8eca0d31b6d03199d95ff8b73b0ea63dc70127425a23741835f1a9683e",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/ablation/llama1/answers.jsonl"
+    },
+    {
+      "path": "qwen/ablation/llama3/answers.jsonl",
+      "bytes": 1219906,
+      "sha256": "07fe1b35d1f85c1ff40f27660b6d80092d7708540d12ad74230e8e38dfff911a",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/ablation/llama3/answers.jsonl"
+    },
+    {
+      "path": "qwen/ablation/qwen06/answers.jsonl",
+      "bytes": 1157030,
+      "sha256": "f7b960ed2c9532cadb817b89f77627d04d8ee263e9eeb3e2b095b95fe353748a",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/ablation/qwen06/answers.jsonl"
+    },
+    {
+      "path": "qwen/ablation/qwen06_20k/answers.jsonl",
+      "bytes": 1151074,
+      "sha256": "ae89ee628a02c99a27831dbf19ca4e764cb0b7ee04b78e1b8e1ec9163896e1bc",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/ablation/qwen06_20k/answers.jsonl"
+    },
+    {
+      "path": "qwen/ablation/qwen17/answers.jsonl",
+      "bytes": 1170203,
+      "sha256": "9759a07d60dc7f9dd553657084c0cfba7098b13891d69445f6e53a33530f3074",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/ablation/qwen17/answers.jsonl"
+    },
+    {
+      "path": "qwen/ablation/qwen4/answers.jsonl",
+      "bytes": 1134706,
+      "sha256": "e0a6f3487b8f349967995914f6a1efa45ae27a31f94483ba2fac10d912d9cb19",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/ablation/qwen4/answers.jsonl"
+    },
+    {
+      "path": "qwen/ablation/teacher/answers.jsonl",
+      "bytes": 1043611,
+      "sha256": "7153d57c0ca6ebd115e1cf0017f8c70a0c97202563745c22b0144628a1b93fe7",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/ablation/teacher/answers.jsonl"
+    },
+    {
+      "path": "qwen/main/falcon05/answers.jsonl",
+      "bytes": 1431412,
+      "sha256": "ba4f0cb3fe16571c6e87545af4e1f2ca5767e6bb3d50f00c3efa42b39fe73d6a",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/main/falcon05/answers.jsonl"
+    },
+    {
+      "path": "qwen/main/falcon15/answers.jsonl",
+      "bytes": 1411593,
+      "sha256": "741ef15dfe7ca7e8c61e4622d57bdcac5c38691315ceccadad2d220440936faa",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/main/falcon15/answers.jsonl"
+    },
+    {
+      "path": "qwen/main/falcon15deep/answers.jsonl",
+      "bytes": 1458545,
+      "sha256": "f4c08cb67213d74edcd9a2f9b9354562d3df0150889d5ebb7fb13fd726148cc7",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/main/falcon15deep/answers.jsonl"
+    },
+    {
+      "path": "qwen/main/falcon3/answers.jsonl",
+      "bytes": 1440929,
+      "sha256": "d442f7c8bcc2977e4bb0f4deaec197a8e043d876e13fb13a2d524647554acadd",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/main/falcon3/answers.jsonl"
+    },
+    {
+      "path": "qwen/main/llama1/answers.jsonl",
+      "bytes": 1451035,
+      "sha256": "9ad0f31efb48d362ce1151189efc95e9fafd978be3ae99f40ac4ca51ca6a5c90",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/main/llama1/answers.jsonl"
+    },
+    {
+      "path": "qwen/main/llama3/answers.jsonl",
+      "bytes": 1472585,
+      "sha256": "2e17d2793b3da64e18f3874d0d9d0c69191ec8b69db55be04a8fcad871ab7c64",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/main/llama3/answers.jsonl"
+    },
+    {
+      "path": "qwen/main/qwen06/answers.jsonl",
+      "bytes": 1449816,
+      "sha256": "6a58ea5701b7d41b9a40838d41f105912b3a27afd27234e1b920e80cf3ccba72",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/main/qwen06/answers.jsonl"
+    },
+    {
+      "path": "qwen/main/qwen06_20k/answers.jsonl",
+      "bytes": 1452053,
+      "sha256": "7de441fcb69c8cf47a8f8a9ecbe51b86447ae9772ac8ef9b1aaf9ede860e164f",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/main/qwen06_20k/answers.jsonl"
+    },
+    {
+      "path": "qwen/main/qwen17/answers.jsonl",
+      "bytes": 1476580,
+      "sha256": "e68bd010f670c5c2cb65077d9b1f9b692df87f8cdb591d48c92961f0bd829990",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/main/qwen17/answers.jsonl"
+    },
+    {
+      "path": "qwen/main/qwen4/answers.jsonl",
+      "bytes": 1458803,
+      "sha256": "38d1361e34b992ffa063c5b10b824718b662b0672f2cfcfbd6052c471c91277d",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/main/qwen4/answers.jsonl"
+    },
+    {
+      "path": "qwen/main/teacher/answers.jsonl",
+      "bytes": 1374807,
+      "sha256": "c62af1fb630a184ab1e047a55990645c40757db7847c97511f7847140540686e",
+      "source": "reports/non_omission_audit_20261104/replay/inputs/qwen/main/teacher/answers.jsonl"
+    }
+  ],
+  "prompt_content": "IDs, trial, variant, condition, constructed truth only; not generation messages",
+  "metadata_sanitization": "Absolute adapter paths reduced to experiment/checkpoint identifiers. All other JSON values are preserved."
+}

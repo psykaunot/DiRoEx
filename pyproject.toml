@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diroex"
+version = "0.1.0"
+description = "Reproducibility tools for DiRoEx robot-log explanation experiments"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+diroex-analysis = "diroex.analysis:main"
+
+[tool.setuptools]
+packages = ["diroex", "diroex.experiments", "diroex.prompting"]
+
+[tool.setuptools.package-dir]
+diroex = "src"
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.txt", "*.sh", "*.md"]

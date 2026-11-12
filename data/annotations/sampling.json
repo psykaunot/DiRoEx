@@ -1,0 +1,93 @@
+{
+  "seed": 20261108216,
+  "population_episodes": 805,
+  "population_student_responses": 14490,
+  "selected_episodes": 216,
+  "selected_responses": 216,
+  "selection": "SRSWOR36episodes within each audience/detail mode, then randomized balanced assignment of2episodes/configuration/mode; no coverage-based rejection.",
+  "source_sha256": "418e4418f20b9684618d56af500e8bbdf33803050d9516cbe7224d4abd45c570",
+  "strata": [
+    {
+      "user_type": "expert",
+      "detail_level": "brief",
+      "population_episodes": 143,
+      "selected_episodes": 36,
+      "episode_inclusion_probability": 0.2517482517482518,
+      "response_inclusion_probability": 0.013986013986013986,
+      "response_inverse_probability_weight": 71.5
+    },
+    {
+      "user_type": "expert",
+      "detail_level": "standard",
+      "population_episodes": 112,
+      "selected_episodes": 36,
+      "episode_inclusion_probability": 0.32142857142857145,
+      "response_inclusion_probability": 0.017857142857142856,
+      "response_inverse_probability_weight": 56.0
+    },
+    {
+      "user_type": "expert",
+      "detail_level": "detailed",
+      "population_episodes": 145,
+      "selected_episodes": 36,
+      "episode_inclusion_probability": 0.2482758620689655,
+      "response_inclusion_probability": 0.013793103448275862,
+      "response_inverse_probability_weight": 72.5
+    },
+    {
+      "user_type": "normal",
+      "detail_level": "brief",
+      "population_episodes": 141,
+      "selected_episodes": 36,
+      "episode_inclusion_probability": 0.2553191489361702,
+      "response_inclusion_probability": 0.014184397163120567,
+      "response_inverse_probability_weight": 70.5
+    },
+    {
+      "user_type": "normal",
+      "detail_level": "standard",
+      "population_episodes": 141,
+      "selected_episodes": 36,
+      "episode_inclusion_probability": 0.2553191489361702,
+      "response_inclusion_probability": 0.014184397163120567,
+      "response_inverse_probability_weight": 70.5
+    },
+    {
+      "user_type": "normal",
+      "detail_level": "detailed",
+      "population_episodes": 123,
+      "selected_episodes": 36,
+      "episode_inclusion_probability": 0.2926829268292683,
+      "response_inclusion_probability": 0.016260162601626018,
+      "response_inverse_probability_weight": 61.5
+    }
+  ],
+  "question_counts": {
+    "Did the task complete successfully?": 15,
+    "What was the reasoning behind your decisions?": 7,
+    "What information was missing?": 16,
+    "What went wrong?": 8,
+    "What alternative actions did you consider?": 16,
+    "Was there a dropping action in the execution trace?": 17,
+    "What was the problem?": 6,
+    "What was the failure pattern?": 9,
+    "Why did you choose that action?": 8,
+    "Why did you do that step first?": 7,
+    "Were there any execution failures?": 17,
+    "Did you have trouble with any actions?": 13,
+    "Why did you choose that approach?": 11,
+    "Why did you go to that location first?": 11,
+    "What were the main steps in the plan?": 10,
+    "Were you uncertain about any decisions?": 10,
+    "What was the subgoal structure?": 7,
+    "What was the action selection reasoning?": 8,
+    "Why did execution stop?": 6,
+    "At which subgoal did execution fail?": 10,
+    "Why did it stop?": 2,
+    "What were the failure characteristics?": 2
+  },
+  "question_wordings_covered": 22,
+  "question_wordings_in_population": 22,
+  "human_annotations_completed": 0,
+  "precision": "\u00b16.7percentage points is only conservative SRS planning reference, not a guaranteed CI for this design or each mode."
+}

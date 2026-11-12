@@ -1,0 +1,6 @@
+# Partial constraints attested by frozen experiment reports, not a full lock.
+# Torch build used: 2.10.0+cu128 (select the matching CUDA distribution).
+torch==2.10.0
+transformers==4.57.6
+trl==0.24.0
+peft==0.18.1

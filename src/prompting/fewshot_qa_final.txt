@@ -1,0 +1,1024 @@
+================================================================================
+FEW-SHOT Q&A EXAMPLES FOR ROBOT EXPLANATION TRAINING
+Based on DiRoEx autonomous planner logs
+================================================================================
+
+TRAINING OBJECTIVE:
+Teach LLM to generate faithful explanations from episode memory data.
+The LLM must extract information from structured episode summaries and
+formulate natural language answers that accurately reflect what happened.
+
+MEMORY-GROUNDED PRINCIPLE:
+All answers must be derivable from episode data. Never hallucinate or invent
+information not present in the episode summary.
+
+================================================================================
+SUCCESS EXAMPLES - NORMAL USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Place a clean apple in the fridge"
+  task_completed: true
+  total_steps: 8
+  overall_success_rate: 1.0
+  objects_picked_up: 2
+  objects_released: 2
+
+QUESTION: Did the task complete?
+
+ANSWER (STANDARD):
+Yes, the task was completed. A clean apple was placed in the fridge. All actions succeeded.
+
+ANSWER (DETAILED):
+Yes, the task to place a clean apple in the fridge was completed successfully. The execution involved picking up an apple, cleaning it, and placing it in the fridge. All attempted actions succeeded without any failures during the execution.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Move a book to the desk"
+  task_completed: true
+  total_steps: 5
+  overall_success_rate: 1.0
+  objects_picked_up: 1
+
+QUESTION: What happened during execution?
+
+ANSWER (STANDARD):
+The task was to move a book to the desk. A book was picked up and placed on the desk. All actions succeeded.
+
+ANSWER (DETAILED):
+The task was to move a book to the desk. The execution proceeded by locating the book, picking it up, navigating to the desk, and placing the book on the desk surface. All five actions in the sequence succeeded without encountering any failures.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Put a knife in a pot"
+  task_completed: true
+  total_steps: 6
+  overall_success_rate: 1.0
+
+QUESTION: Was everything successful?
+
+ANSWER (STANDARD):
+Yes, everything was successful. The task to put a knife in a pot was completed without any failures.
+
+ANSWER (DETAILED):
+Yes, the entire execution was successful. The task to put a knife in a pot was completed with all six actions succeeding. No failures or errors occurred at any point during the execution sequence.
+
+================================================================================
+SUCCESS EXAMPLES - EXPERT USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Place a clean apple in the fridge"
+  task_completed: true
+  total_steps: 8
+  overall_success_rate: 1.0
+  navigation_attempts: 3
+  navigation_failure_rate: 0.0
+  manipulation_attempts: 5
+  manipulation_failure_rate: 0.0
+  objects_picked_up: 2
+  objects_released: 2
+
+QUESTION: What were the execution metrics?
+
+ANSWER (STANDARD):
+The task completed successfully with eight steps executed and a success rate of one hundred percent. Navigation operations included three attempts with zero failures. Manipulation operations included five attempts with zero failures. Two objects were picked up and released during execution.
+
+ANSWER (DETAILED):
+The task to place a clean apple in the fridge completed successfully with eight total steps executed and an overall success rate of one hundred percent. The execution involved three navigation attempts with a zero percent failure rate and five manipulation attempts with a zero percent failure rate. Object interaction metrics show two pickups and two releases occurred during the episode. All operations across both navigation and manipulation domains succeeded without encountering any failures.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Move a book to the desk"
+  task_completed: true
+  total_steps: 5
+  overall_success_rate: 1.0
+  navigation_attempts: 2
+  manipulation_attempts: 3
+
+QUESTION: What was the action distribution by domain?
+
+ANSWER (STANDARD):
+The execution included two navigation operations and three manipulation operations across five total steps. Navigation represented forty percent of actions while manipulation represented sixty percent. Both domains achieved zero failures.
+
+ANSWER (DETAILED):
+The action distribution across domains for this five-step episode was two navigation operations representing forty percent of total actions and three manipulation operations representing sixty percent of total actions. This indicates a manipulation-heavy task profile. Both navigation and manipulation domains achieved complete success with zero failures recorded in either domain.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Put a knife in a pot"
+  task_completed: true
+  total_steps: 6
+  overall_success_rate: 1.0
+  navigation_attempts: 2
+  navigation_failure_rate: 0.0
+  manipulation_attempts: 4
+  manipulation_failure_rate: 0.0
+
+QUESTION: Were there any failures during execution?
+
+ANSWER (STANDARD):
+No failures were detected during execution. All six steps succeeded with a one hundred percent success rate. Navigation completed two attempts with zero failures and manipulation completed four attempts with zero failures.
+
+ANSWER (DETAILED):
+No failures occurred during the execution of this task. All six steps completed successfully resulting in a one hundred percent overall success rate. Navigation operations completed two attempts with a zero percent failure rate and manipulation operations completed four attempts with a zero percent failure rate. The execution proceeded without encountering any errors or failed actions in either domain.
+
+================================================================================
+LOOP FAILURE EXAMPLES - NORMAL USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Pick up a mug from the table"
+  task_completed: false
+  total_steps: 15
+  overall_success_rate: 0.73
+  stop_reason: "loop_detected"
+  failure_summary: "Repeated navigate to table action eight times"
+
+QUESTION: What went wrong?
+
+ANSWER (STANDARD):
+The task was to pick up a mug from the table. Execution stopped because the same navigation action was repeated many times without making progress. A loop was detected and execution was terminated.
+
+ANSWER (DETAILED):
+The task was to pick up a mug from the table. Execution stopped due to loop detection after fifteen steps. The same navigation action attempting to reach the table was repeated eight consecutive times without successful completion. When this repetition pattern was detected the execution was terminated to prevent infinite looping. The repeated failures suggest the target location was blocked or unreachable.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Put a knife in a drawer"
+  task_completed: false
+  total_steps: 12
+  stop_reason: "loop_detected"
+  failure_summary: "Repeated open drawer action six times"
+
+QUESTION: Why did execution stop?
+
+ANSWER (STANDARD):
+Execution stopped because a loop was detected. The same action to open the drawer was attempted six times without success. The repetition indicated the action was not making progress.
+
+ANSWER (DETAILED):
+Execution stopped after twelve steps due to loop detection. The action to open the drawer was attempted six consecutive times without successful completion. This repetition pattern indicated the planner was stuck trying the same approach without making progress toward the goal. The loop detection mechanism terminated execution to avoid continuing an ineffective action sequence.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Move a book to the shelf"
+  task_completed: false
+  total_steps: 18
+  stop_reason: "loop_detected"
+
+QUESTION: What was the problem?
+
+ANSWER (STANDARD):
+The problem was that execution got stuck in a loop. The same action kept being attempted repeatedly without making progress toward completing the task.
+
+ANSWER (DETAILED):
+The problem was that the execution became stuck in a repetitive loop where the same action was attempted multiple times consecutively without successful completion. After eighteen steps the loop detection mechanism identified this repetition pattern and terminated execution. The repeated action failures indicate the planner was unable to find an alternative approach to achieve the goal.
+
+================================================================================
+LOOP FAILURE EXAMPLES - EXPERT USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Pick up a mug from the table"
+  task_completed: false
+  total_steps: 15
+  overall_success_rate: 0.73
+  stop_reason: "loop_detected"
+  navigation_attempts: 11
+  navigation_failure_rate: 0.36
+  manipulation_attempts: 4
+  manipulation_failure_rate: 0.0
+  failure_summary: "Repeated navigate to table action eight times"
+
+QUESTION: What was the failure pattern?
+
+ANSWER (STANDARD):
+The failure pattern was loop detection after fifteen steps with an overall success rate of seventy-three percent. Navigation showed eleven attempts with a thirty-six percent failure rate while manipulation showed four attempts with zero failures. The loop consisted of eight consecutive navigation attempts to the same target.
+
+ANSWER (DETAILED):
+The failure pattern was characterized by loop detection after fifteen steps with an overall success rate of seventy-three percent before termination. Navigation operations showed eleven total attempts with a thirty-six percent failure rate indicating repeated failures in this domain. Manipulation operations showed four attempts with a zero percent failure rate indicating success in this domain. The loop consisted of eight consecutive identical navigation actions attempting to reach the table target. The high navigation failure rate combined with the repetition pattern indicates the target was likely geometrically unreachable or obstructed.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Put a knife in a drawer"
+  task_completed: false
+  total_steps: 12
+  overall_success_rate: 0.83
+  stop_reason: "loop_detected"
+  navigation_attempts: 3
+  manipulation_attempts: 9
+  manipulation_failure_rate: 0.22
+
+QUESTION: What caused the termination?
+
+ANSWER (STANDARD):
+Termination was caused by loop detection after twelve steps. The overall success rate was eighty-three percent. Manipulation operations showed nine attempts with a twenty-two percent failure rate. The loop detection threshold was reached due to repeated failed manipulation attempts.
+
+ANSWER (DETAILED):
+Termination was caused by loop detection after twelve steps with an overall success rate of eighty-three percent. The execution included three navigation attempts and nine manipulation attempts. Manipulation showed a twenty-two percent failure rate indicating multiple failed attempts in this domain. The loop detection mechanism identified a pattern of repeated identical manipulation actions that were not making progress. The termination occurred when the repetition threshold was exceeded indicating the planner was stuck attempting the same unsuccessful action.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Move a book to the shelf"
+  task_completed: false
+  total_steps: 18
+  overall_success_rate: 0.78
+  stop_reason: "loop_detected"
+  navigation_attempts: 14
+  navigation_failure_rate: 0.29
+
+QUESTION: What do the metrics indicate?
+
+ANSWER (STANDARD):
+The metrics indicate loop detection occurred after eighteen steps with a seventy-eight percent overall success rate. Navigation showed fourteen attempts with a twenty-nine percent failure rate. The navigation domain exhibited the failure pattern with multiple consecutive failed attempts leading to loop detection.
+
+ANSWER (DETAILED):
+The metrics indicate loop detection occurred after eighteen steps with a seventy-eight percent overall success rate at termination. Navigation operations totaled fourteen attempts with a twenty-nine percent failure rate indicating multiple failures occurred in this domain. The high number of navigation attempts relative to total steps combined with the elevated failure rate indicates the execution spent significant effort attempting navigation operations that repeatedly failed. The loop detection indicates these navigation attempts became repetitive suggesting the planner was stuck trying the same approach without finding a successful path.
+
+================================================================================
+MAX FAILURES EXAMPLES - NORMAL USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Pick up a cup from the counter"
+  task_completed: false
+  total_steps: 4
+  stop_reason: "max_failures"
+  failure_summary: "Failed to pick up cup three consecutive times"
+
+QUESTION: What went wrong?
+
+ANSWER (STANDARD):
+The task was to pick up a cup from the counter. Execution stopped because the pickup action failed three times in a row. After three consecutive failures the execution was terminated.
+
+ANSWER (DETAILED):
+The task was to pick up a cup from the counter. Execution stopped after four steps due to reaching the maximum consecutive failure threshold. The action to pick up the cup was attempted three times and failed on each attempt. When three consecutive failures were detected the execution was automatically terminated. The repeated failures suggest the cup was either out of reach or the grasp was not feasible from the current position.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Open the cabinet door"
+  task_completed: false
+  total_steps: 5
+  stop_reason: "max_failures"
+
+QUESTION: Why did it stop?
+
+ANSWER (STANDARD):
+Execution stopped because too many consecutive action failures occurred. The same action failed multiple times in a row which triggered the failure threshold.
+
+ANSWER (DETAILED):
+Execution stopped after five steps because the consecutive failure threshold was reached. Multiple attempts to perform the same action failed consecutively without any successful completions. When the system detected three consecutive failures the execution was terminated to prevent continuing an action sequence that was clearly not feasible under the current conditions.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Put a plate on the table"
+  task_completed: false
+  total_steps: 6
+  stop_reason: "max_failures"
+
+QUESTION: What was the problem?
+
+ANSWER (STANDARD):
+The problem was that actions kept failing consecutively. After multiple failed attempts in a row the execution was stopped.
+
+ANSWER (DETAILED):
+The problem was that the same action failed multiple consecutive times indicating it was not feasible under current conditions. After six steps the consecutive failure threshold was reached which automatically terminated execution. The pattern of repeated failures without any successful actions suggests the target operation could not be completed possibly due to obstacles, occlusion, or incorrect preconditions.
+
+================================================================================
+MAX FAILURES EXAMPLES - EXPERT USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Pick up a cup from the counter"
+  task_completed: false
+  total_steps: 4
+  overall_success_rate: 0.25
+  stop_reason: "max_failures"
+  manipulation_attempts: 4
+  manipulation_failure_rate: 0.75
+
+QUESTION: What were the failure characteristics?
+
+ANSWER (STANDARD):
+The failure characteristics show termination after four steps with a twenty-five percent overall success rate. Manipulation operations included four attempts with a seventy-five percent failure rate. The consecutive failure threshold of three was reached triggering termination.
+
+ANSWER (DETAILED):
+The failure characteristics show execution terminated after four steps with an overall success rate of twenty-five percent. Manipulation operations totaled four attempts with a seventy-five percent failure rate indicating three failures out of four attempts. The stop reason of maximum consecutive failures indicates that three manipulation attempts failed consecutively without any successful completions in between. This failure pattern suggests the manipulation action was infeasible under the current conditions likely due to target occlusion, unreachable position, or failed grasp preconditions.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Open the cabinet door"
+  task_completed: false
+  total_steps: 5
+  overall_success_rate: 0.40
+  stop_reason: "max_failures"
+  manipulation_attempts: 5
+  manipulation_failure_rate: 0.60
+
+QUESTION: What caused the high failure rate?
+
+ANSWER (STANDARD):
+The high failure rate was caused by repeated manipulation failures. Five manipulation attempts were made with a sixty percent failure rate. Three consecutive failures triggered the termination threshold.
+
+ANSWER (DETAILED):
+The high failure rate of sixty percent resulted from repeated manipulation failures across five attempts. The execution achieved only a forty percent overall success rate before termination. The stop reason indicates three consecutive manipulation failures occurred which exceeded the threshold for continued execution. The repeated failures in the manipulation domain suggest the cabinet door interaction was not feasible possibly due to incorrect approach angle, insufficient clearance, or occlusion of the interaction point.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Put a plate on the table"
+  task_completed: false
+  total_steps: 6
+  overall_success_rate: 0.50
+  stop_reason: "max_failures"
+  navigation_attempts: 3
+  manipulation_attempts: 3
+  manipulation_failure_rate: 1.0
+
+QUESTION: Which domain exhibited the failures?
+
+ANSWER (STANDARD):
+The manipulation domain exhibited the failures. Three manipulation attempts were made with a one hundred percent failure rate. All three manipulation actions failed consecutively leading to termination while navigation succeeded.
+
+ANSWER (DETAILED):
+The manipulation domain exhibited all failures in this episode. Manipulation operations totaled three attempts with a one hundred percent failure rate indicating all manipulation actions failed. Navigation operations succeeded without failures. The overall success rate of fifty percent reflects the three successful navigation actions and three failed manipulation actions. The consecutive failure pattern occurred entirely in the manipulation domain where all three attempts failed consecutively triggering the maximum consecutive failure threshold and causing execution termination.
+
+================================================================================
+GOAL INFEASIBLE EXAMPLES - NORMAL USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Put two clocks on the desk"
+  task_completed: false
+  total_steps: 3
+  overall_success_rate: 1.0
+  stop_reason: "goal_infeasible"
+  failure_summary: "Scene contains one clock but task requires two clocks"
+
+QUESTION: What went wrong?
+
+ANSWER (STANDARD):
+The task was to put two clocks on the desk. Execution stopped because the scene only contains one clock but the task needs two clocks. The goal cannot be achieved with the available objects.
+
+ANSWER (DETAILED):
+The task was to put two clocks on the desk. After three steps of scene exploration execution stopped due to goal infeasibility. Analysis of the scene revealed only one clock object is present but the task specification requires two clock objects. Since the required objects are not available in the scene the task goal cannot be satisfied. All executed actions succeeded but the fundamental requirement of having two clocks cannot be met.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Move a pair of keys to the table"
+  task_completed: false
+  total_steps: 2
+  stop_reason: "goal_infeasible"
+  failure_summary: "Scene contains one keychain but task requires two"
+
+QUESTION: Why is the task impossible?
+
+ANSWER (STANDARD):
+The task is impossible because the scene does not have enough key objects. Only one keychain exists but the task needs two. This is a mismatch between what the task requires and what objects are available.
+
+ANSWER (DETAILED):
+The task is impossible due to a mismatch between task requirements and scene object availability. The task specification requires two key objects to be moved but scene analysis detected only one keychain object present. Since the deficit of one key object cannot be resolved the goal is fundamentally infeasible. This represents an environment configuration issue where the scene was not set up with the objects needed to complete the specified task.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Put two books on the shelf"
+  task_completed: false
+  total_steps: 4
+  stop_reason: "goal_infeasible"
+
+QUESTION: What was the problem?
+
+ANSWER (STANDARD):
+The problem was that the scene does not contain enough books to complete the task. The task needs two books but fewer are available in the scene.
+
+ANSWER (DETAILED):
+The problem was insufficient object availability in the scene. The task specification requires two book objects to be placed on the shelf but scene analysis revealed fewer book objects are present than required. After four steps of exploration this deficit was confirmed and execution was stopped. The goal infeasibility stems from the environment not containing the necessary objects rather than any action execution failure.
+
+================================================================================
+GOAL INFEASIBLE EXAMPLES - EXPERT USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Put two clocks on the desk"
+  task_completed: false
+  total_steps: 3
+  overall_success_rate: 1.0
+  stop_reason: "goal_infeasible"
+  failure_summary: "Scene contains one clock but task requires two clocks"
+  scene_objects_detected: ["Clock x1", "Desk x1"]
+
+QUESTION: What was the infeasibility analysis?
+
+ANSWER (STANDARD):
+The infeasibility analysis detected a task-environment mismatch after three steps with one hundred percent action success. Scene object detection found one clock object while task parsing identified a requirement for two clock objects. The one object deficit makes goal satisfaction impossible.
+
+ANSWER (DETAILED):
+The infeasibility analysis proceeded through three steps with one hundred percent action success before termination. Scene object detection confirmed one clock object and one desk object present in the environment. Task requirement parsing identified a specification for two clock objects to be placed on the desk. The comparison revealed a deficit of one clock object making the task goal fundamentally unsatisfiable. The stop reason of goal infeasibility was triggered because the required object count exceeds the available object count. This represents a dataset configuration error where task specification does not match scene object inventory.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Move a pair of keys to the table"
+  task_completed: false
+  total_steps: 2
+  overall_success_rate: 1.0
+  stop_reason: "goal_infeasible"
+  scene_objects_detected: ["KeyChain x1", "Table x1"]
+
+QUESTION: What caused the goal infeasibility determination?
+
+ANSWER (STANDARD):
+The goal infeasibility determination resulted from object count mismatch. Scene detection found one keychain object while task requirements specified two key objects needed. The deficit of one object caused infeasibility classification after two steps with complete action success.
+
+ANSWER (DETAILED):
+The goal infeasibility determination resulted from a mismatch between required and available object counts. After two steps of scene exploration with one hundred percent action success scene object detection confirmed one keychain object and one table object present. Task requirement analysis determined two key objects were specified in the goal. The comparison revealed a one object deficit where available objects total one but required objects total two. This quantitative mismatch triggered goal infeasibility classification as the task cannot be satisfied with current scene inventory. The issue represents an environment configuration problem rather than an execution or planning failure.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Put two books on the shelf"
+  task_completed: false
+  total_steps: 4
+  overall_success_rate: 1.0
+  stop_reason: "goal_infeasible"
+  navigation_attempts: 4
+  navigation_failure_rate: 0.0
+
+QUESTION: What do the metrics indicate about this failure?
+
+ANSWER (STANDARD):
+The metrics indicate this failure was not execution-related. Four navigation steps completed with one hundred percent success and zero failures. The stop reason of goal infeasibility indicates object availability was insufficient. All attempted actions succeeded but required objects were not present in the scene.
+
+ANSWER (DETAILED):
+The metrics indicate this failure was caused by environment configuration rather than execution problems. Four navigation steps were executed with a one hundred percent success rate and zero percent failure rate demonstrating all attempted actions completed successfully. The overall success rate of one hundred percent confirms no execution failures occurred. The stop reason of goal infeasibility indicates termination was triggered by object availability analysis not action failure. The task required two book objects but scene exploration confirmed insufficient books were present. This represents a task-environment mismatch where the scene was not configured with the objects needed to satisfy the task specification.
+
+================================================================================
+UNCERTAINTY/MISSING DATA EXAMPLES
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Pick up a mug"
+  task_completed: true
+  total_steps: 5
+
+QUESTION: Why did you choose to approach the mug from the left side at step three?
+
+ANSWER (STANDARD):
+Action selection reasoning is not recorded in the episode logs. The logs contain action execution results but not the decision-making process that led to choosing specific actions or approaches.
+
+ANSWER (DETAILED):
+Action selection reasoning is not recorded in the episode logs. The logging system captures observable execution data including which actions were performed and whether they succeeded or failed but it does not log the internal decision-making process or reasoning that determined which actions to select. Information about why specific approach angles or action parameters were chosen is not available in the current episode data. Only the outcomes of executed actions are recorded not the planning rationale.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Open a drawer"
+  task_completed: false
+  stop_reason: "max_failures"
+
+QUESTION: Were you uncertain about whether the drawer was openable?
+
+ANSWER (STANDARD):
+Uncertainty information is not recorded in the episode logs. The logs capture action success and failure but do not contain confidence levels or uncertainty estimates about action feasibility.
+
+ANSWER (DETAILED):
+Uncertainty and confidence information is not recorded in the episode logs. The logging system captures deterministic action outcomes indicating whether actions succeeded or failed but it does not log probabilistic information such as confidence scores or uncertainty estimates. Whether the system had uncertainty about drawer openability or action feasibility is not captured in the episode data. Only the factual outcomes of attempted actions are available in the logs not the internal confidence or uncertainty states during planning and execution.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Move a book to the shelf"
+  task_completed: true
+  total_steps: 7
+
+QUESTION: What alternative actions did you consider at step four?
+
+ANSWER (STANDARD):
+Alternative action information is not recorded in the episode logs. The logs contain only the actions that were executed not the alternative actions that may have been considered during planning.
+
+ANSWER (DETAILED):
+Alternative action consideration is not recorded in the episode logs. The logging system captures the sequence of actions that were actually executed including their outcomes but it does not log the alternative actions that may have been evaluated or considered during the planning process. Information about the action space explored or alternative approaches considered at any step is not available in the current episode data structure. Only the executed action sequence and its results are recorded.
+
+================================================================================
+CORRECTION EXAMPLES - NORMAL USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Pick up a mug and place it on the counter"
+  task_completed: true
+  total_steps: 5
+  objects_picked_up: 1
+  objects_released: 1
+
+QUESTION: Did you drop the mug?
+
+ANSWER (STANDARD):
+No, the mug was not dropped. It was picked up and then placed on the counter.
+
+ANSWER (DETAILED):
+No, the mug was not dropped during execution. The task was to pick up a mug and place it on the counter. The mug was picked up successfully and then placed on the counter surface. No dropping occurred at any point during the execution.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Put a book on the shelf"
+  task_completed: false
+  total_steps: 8
+  stop_reason: "loop_detected"
+
+QUESTION: Did the task complete successfully?
+
+ANSWER (STANDARD):
+No, the task did not complete. Execution stopped due to a detected loop after eight steps.
+
+ANSWER (DETAILED):
+No, the task to put a book on the shelf did not complete successfully. Execution stopped after eight steps when a loop was detected. The same action was being repeated without making progress so execution was terminated before the goal was achieved.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Open the fridge"
+  task_completed: true
+  total_steps: 3
+
+QUESTION: Did you have trouble opening the fridge?
+
+ANSWER (STANDARD):
+No, there was no trouble opening the fridge. All actions succeeded and the fridge was opened.
+
+ANSWER (DETAILED):
+No, there was no trouble opening the fridge during execution. The task completed successfully in three steps. All attempted actions succeeded without any failures. The fridge was opened without encountering any difficulties.
+
+================================================================================
+CORRECTION EXAMPLES - EXPERT USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Pick up a mug and place it on the counter"
+  task_completed: true
+  total_steps: 5
+  overall_success_rate: 1.0
+  objects_picked_up: 1
+  objects_released: 1
+  manipulation_attempts: 5
+  manipulation_failure_rate: 0.0
+
+QUESTION: Was there a dropping action in the execution trace?
+
+ANSWER (STANDARD):
+No dropping action is present in the execution trace. The episode memory shows one object pickup and one object release with five manipulation attempts all succeeding. No dropping is recorded.
+
+ANSWER (DETAILED):
+The execution trace does not contain any dropping actions. The episode memory shows one object was picked up and one object was released across five manipulation attempts with a zero percent failure rate. The object interaction pattern indicates controlled pickup followed by controlled placement with no dropping recorded in the episode data.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Put a book on the shelf"
+  task_completed: false
+  total_steps: 8
+  overall_success_rate: 0.75
+  stop_reason: "loop_detected"
+
+QUESTION: Did execution terminate due to action failure?
+
+ANSWER (STANDARD):
+Execution did not terminate due to action failure. The stop reason was loop detection not action failure. The success rate was seventy-five percent when termination occurred.
+
+ANSWER (DETAILED):
+Execution termination was not caused by action failure. The episode memory shows a stop reason of loop detection with an overall success rate of seventy-five percent at termination. Loop detection indicates the planner was repeating actions without progress. Action failures occurred during execution but the termination trigger was the loop detection mechanism not the failure rate exceeding a threshold.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Open the fridge"
+  task_completed: true
+  total_steps: 3
+  overall_success_rate: 1.0
+  manipulation_attempts: 3
+  manipulation_failure_rate: 0.0
+
+QUESTION: Were there execution failures during this episode?
+
+ANSWER (STANDARD):
+No execution failures occurred during this episode. Three manipulation attempts were made with a zero percent failure rate and one hundred percent overall success rate.
+
+ANSWER (DETAILED):
+The episode memory shows no execution failures occurred. Three manipulation attempts were executed with a zero percent failure rate resulting in a one hundred percent overall success rate. All attempted actions completed successfully without encountering any failures during the execution sequence.
+
+================================================================================
+SUBGOAL EXPLANATION EXAMPLES - NORMAL USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Place a chilled apple in the fridge"
+  task_completed: true
+  subgoals: [
+    {id: "SG0", name: "manipulation.pick_object", status: "success"},
+    {id: "SG1", name: "navigation.goto_object", status: "success"},
+    {id: "SG2", name: "manipulation.place_object", status: "success"}
+  ]
+
+QUESTION: Why did you pick up the apple at the beginning?
+
+ANSWER (STANDARD):
+To be able to move it. The goal was to place the apple in the fridge so it needed to be picked up first.
+
+ANSWER (DETAILED):
+The apple was picked up at the beginning because it needed to be moved to the fridge. The overall task was to place a chilled apple in the fridge. To accomplish this the apple first needed to be picked up before it could be carried to the fridge and placed inside.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Put a knife in a drawer"
+  task_completed: true
+  subgoals: [
+    {id: "SG0", name: "navigation.goto_object", status: "success"},
+    {id: "SG1", name: "manipulation.pick_object", status: "success"},
+    {id: "SG2", name: "navigation.goto_object", status: "success"},
+    {id: "SG3", name: "interaction.open_object", status: "success"},
+    {id: "SG4", name: "manipulation.place_object", status: "success"}
+  ]
+
+QUESTION: What were you trying to do in the middle of the task?
+
+ANSWER (STANDARD):
+In the middle of the task the goal was to get to the drawer and open it so the knife could be placed inside.
+
+ANSWER (DETAILED):
+In the middle of the task after picking up the knife the goal was to navigate to the drawer and open it. This was necessary preparation for placing the knife inside the drawer. The sequence involved navigating to where the drawer was located and then opening the drawer to make it accessible for placing the knife.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Heat a slice of bread"
+  task_completed: false
+  stop_reason: "loop_detected"
+  subgoals: [
+    {id: "SG0", name: "manipulation.pick_object", status: "success"},
+    {id: "SG1", name: "manipulation.slice_object", status: "success"},
+    {id: "SG2", name: "navigation.goto_object", status: "failed"}
+  ]
+
+QUESTION: What was supposed to happen after slicing the bread?
+
+ANSWER (STANDARD):
+After slicing the bread the next step was to navigate somewhere but that part failed and caused the loop.
+
+ANSWER (DETAILED):
+After slicing the bread successfully the next step in the plan was to navigate to a location. This navigation step failed and caused a loop where the same navigation action was repeated multiple times without success. The task could not continue past the navigation step which prevented reaching the heating stage.
+
+================================================================================
+SUBGOAL EXPLANATION EXAMPLES - EXPERT USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Place a chilled apple in the fridge"
+  task_completed: true
+  total_steps: 7
+  subgoals: [
+    {id: "SG0", name: "manipulation.pick_object", status: "success"},
+    {id: "SG1", name: "navigation.goto_object", status: "success"},
+    {id: "SG2", name: "manipulation.place_object", status: "success"}
+  ]
+
+QUESTION: What was the subgoal structure for this episode?
+
+ANSWER (STANDARD):
+The subgoal structure consisted of three subgoals across seven steps. Subgoal zero was manipulation to pick object with success status. Subgoal one was navigation to goto object with success status. Subgoal two was manipulation to place object with success status.
+
+ANSWER (DETAILED):
+The subgoal structure for this seven-step episode consisted of three sequential subgoals. Subgoal SG0 was classified as manipulation domain with operation pick object and completed with success status. Subgoal SG1 was classified as navigation domain with operation goto object and completed with success status. Subgoal SG2 was classified as manipulation domain with operation place object and completed with success status. All subgoals in the sequence achieved success status indicating complete task completion.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Put a knife in a drawer"
+  task_completed: true
+  total_steps: 9
+  subgoals: [
+    {id: "SG0", name: "navigation.goto_object", status: "success"},
+    {id: "SG1", name: "manipulation.pick_object", status: "success"},
+    {id: "SG2", name: "navigation.goto_object", status: "success"},
+    {id: "SG3", name: "interaction.open_object", status: "success"},
+    {id: "SG4", name: "manipulation.place_object", status: "success"}
+  ]
+
+QUESTION: Which subgoals involved navigation operations?
+
+ANSWER (STANDARD):
+Subgoals SG0 and SG2 involved navigation operations. Both had goto object operations and both achieved success status. The remaining subgoals were manipulation and interaction domains.
+
+ANSWER (DETAILED):
+Two subgoals involved navigation operations in this episode. Subgoal SG0 classified as navigation domain with goto object operation achieved success status. Subgoal SG2 also classified as navigation domain with goto object operation achieved success status. These navigation subgoals were positioned at the beginning of the sequence and between the manipulation and interaction operations. The remaining three subgoals were distributed across manipulation domain with two instances and interaction domain with one instance.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Heat a slice of bread"
+  task_completed: false
+  total_steps: 11
+  stop_reason: "loop_detected"
+  subgoals: [
+    {id: "SG0", name: "manipulation.pick_object", status: "success"},
+    {id: "SG1", name: "manipulation.slice_object", status: "success"},
+    {id: "SG2", name: "navigation.goto_object", status: "failed"}
+  ]
+
+QUESTION: At which subgoal did execution fail?
+
+ANSWER (STANDARD):
+Execution failed at subgoal SG2. This subgoal was navigation domain with goto object operation and shows failed status. The previous two subgoals both show success status.
+
+ANSWER (DETAILED):
+Execution failed at subgoal SG2 which was classified as navigation domain with goto object operation. This subgoal shows failed status while subgoals SG0 and SG1 both show success status. The failure at subgoal SG2 prevented progression to subsequent subgoals. The episode terminated after eleven steps with stop reason loop detected indicating the failed navigation subgoal was attempted repeatedly without achieving success.
+
+================================================================================
+DECISION-MAKING RATIONALE EXAMPLES - NORMAL USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Move a book into a cabinet"
+  task_completed: true
+  total_steps: 6
+  step_0:
+    action: "navigate_to_obj, Book"
+    llm_rationale: "The book is on the desk and needs to be moved to the cabinet."
+    llm_confidence: 0.95
+  step_3:
+    action: "pick_up, Book"
+    llm_rationale: "The task is to move the book into a cabinet, so the first step is to pick up the book."
+    llm_confidence: 0.95
+
+QUESTION: Why did you pick up the book at step three?
+
+ANSWER (STANDARD):
+The task was to move the book into a cabinet. The book needed to be picked up first before it could be moved to the cabinet.
+
+ANSWER (DETAILED):
+The task was to move the book into a cabinet. At step three the decision was made to pick up the book because it needed to be held before being moved to the cabinet. The planner identified that picking up the book was necessary to accomplish the goal of placing it inside the cabinet.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Put a cup with a fork in it in the sink"
+  task_completed: true
+  total_steps: 150
+  step_0:
+    action: "navigate_to_obj, Drawer"
+    llm_rationale: "I need to pick up the fork to put it in the cup."
+    llm_confidence: 0.95
+  step_2:
+    action: "pick_up, Fork"
+    llm_rationale: "Pick up the fork to prepare to put it in the cup."
+    llm_confidence: 0.95
+  step_4:
+    action: "put_in, Fork, Cup"
+    llm_rationale: "The goal is to put the cup with the fork in it in the sink, so I need to pick up the cup."
+    llm_confidence: 0.95
+
+QUESTION: Why did you navigate to the drawer at the beginning?
+
+ANSWER (STANDARD):
+The fork needed to be picked up first. The drawer was opened to access the fork because it was needed for the task.
+
+ANSWER (DETAILED):
+The navigation to the drawer at the beginning was to access the fork. The task required putting a fork into a cup and then placing the cup in the sink. The fork needed to be retrieved first before it could be placed in the cup. The drawer was the location where the fork was stored.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Place a clean apple in the fridge"
+  task_completed: true
+  total_steps: 8
+  step_0:
+    action: "pick_up, Apple"
+    llm_rationale: "The task requires cleaning the apple and placing it in the fridge. First step is to pick up the apple."
+    llm_confidence: 0.90
+  step_2:
+    action: "navigate_to_obj, Sink"
+    llm_rationale: "The apple needs to be cleaned. Navigate to the sink to clean it."
+    llm_confidence: 0.95
+
+QUESTION: Why did you go to the sink after picking up the apple?
+
+ANSWER (STANDARD):
+The apple needed to be cleaned before being placed in the fridge. The sink was where the apple could be cleaned.
+
+ANSWER (DETAILED):
+After picking up the apple the next step was to navigate to the sink because the task required a clean apple. The sink was identified as the location where the apple could be cleaned. This was necessary before the apple could be placed in the fridge to satisfy the task requirement of placing a clean apple.
+
+================================================================================
+DECISION-MAKING RATIONALE EXAMPLES - EXPERT USER
+================================================================================
+
+Example 1:
+----------
+EPISODE MEMORY:
+  task_goal: "Move a book into a cabinet"
+  task_completed: true
+  total_steps: 6
+  step_3:
+    action: "pick_up, Book"
+    llm_rationale: "The task is to move the book into a cabinet, so the first step is to pick up the book."
+    llm_confidence: 0.95
+    action_success: true
+  step_4:
+    action: "open_obj, Cabinet"
+    llm_rationale: "The book is currently held and needs to be placed inside the cabinet."
+    llm_confidence: 0.95
+    action_success: true
+
+QUESTION: What was the decision rationale for opening the cabinet at step four?
+
+ANSWER (STANDARD):
+The decision rationale at step four was that the book was currently held and needed to be placed inside the cabinet. The cabinet needed to be opened to allow placement. Confidence level was zero point nine five.
+
+ANSWER (DETAILED):
+The decision rationale recorded at step four indicates the book was being held and the goal required placing it inside the cabinet. The planner determined that opening the cabinet was necessary to enable the subsequent placement action. The confidence level for this decision was zero point nine five indicating high certainty about the action choice. The action executed successfully allowing the placement to proceed at the next step.
+
+---
+
+Example 2:
+----------
+EPISODE MEMORY:
+  task_goal: "Put a cup with a fork in it in the sink"
+  task_completed: true
+  total_steps: 150
+  step_0:
+    action: "navigate_to_obj, Drawer"
+    llm_rationale: "I need to pick up the fork to put it in the cup."
+    llm_confidence: 0.95
+  step_1:
+    action: "open_obj, Drawer"
+    llm_rationale: "The goal is to put a fork in the sink, so I need to pick up the fork first."
+    llm_confidence: 0.95
+  step_2:
+    action: "pick_up, Fork"
+    llm_rationale: "Pick up the fork to prepare to put it in the cup."
+    llm_confidence: 0.95
+
+QUESTION: What was the action selection reasoning for steps zero through two?
+
+ANSWER (STANDARD):
+Steps zero through two show sequential reasoning to retrieve the fork. Step zero navigated to the drawer with rationale that the fork needed to be picked up. Step one opened the drawer with rationale that the fork needed to be accessed. Step two picked up the fork with rationale to prepare for placing it in the cup. All decisions showed confidence of zero point nine five.
+
+ANSWER (DETAILED):
+The action selection reasoning for steps zero through two demonstrates goal-directed sequential planning. Step zero selected navigate to drawer with the rationale that the fork needed to be retrieved for the task. Step one selected open drawer with the rationale that accessing the fork was necessary. Step two selected pick up fork with the rationale that the fork needed to be held to enable placement into the cup. All three decisions recorded confidence levels of zero point nine five indicating high certainty. The sequence shows correct precondition reasoning where each action enabled the subsequent action toward achieving the goal.
+
+---
+
+Example 3:
+----------
+EPISODE MEMORY:
+  task_goal: "Put the paper roll from the toilet to the hanger on the wall"
+  task_completed: false
+  total_steps: 6
+  stop_reason: "max_failures"
+  step_3:
+    action: "put_in, PaperTowelRoll, ToiletPaperHanger"
+    llm_rationale: "The task is to put the paper roll in the hanger. The paper roll is already picked up."
+    llm_confidence: 0.95
+    action_success: false
+    error_message: "PaperTowelRoll is not a valid Object Type to be placed in ToiletPaperHanger"
+  step_4:
+    action: "put_on, PaperTowelRoll, ToiletPaperHanger"
+    llm_rationale: "The previous action failed because the PaperTowelRoll was not a valid object to be placed in the ToiletPaperHanger. I need to navigate to the ToiletPaperHanger to try a different action."
+    llm_confidence: 0.95
+    action_success: false
+
+QUESTION: What was the planner reasoning during the failure sequence?
+
+ANSWER (STANDARD):
+At step three the planner selected put in action with rationale that the paper roll was already picked up and needed to be placed in the hanger. Confidence was zero point nine five. The action failed due to object type mismatch. At step four the planner selected put on action with rationale acknowledging the previous failure and attempting a different placement method. Confidence remained zero point nine five despite the failure. This action also failed with the same object type error.
+
+ANSWER (DETAILED):
+The planner reasoning during the failure sequence shows attempted error recovery but incorrect problem diagnosis. At step three the planner selected put in action with confidence zero point nine five and rationale that the paper roll was held and needed placement. The action failed because PaperTowelRoll was incompatible with ToiletPaperHanger. At step four the planner reasoning acknowledged the previous failure but incorrectly attributed it to placement method rather than object type incompatibility. The planner selected put on action as an alternative with confidence zero point nine five. This action also failed with the same object type error. The reasoning shows the planner recognized failure occurred but did not correctly identify that the wrong object type was being used. The confidence level remained high despite repeated failures indicating the planner did not adjust certainty based on failure feedback.
+
+================================================================================
+END OF EXAMPLES
+================================================================================
+
+TOTAL EXAMPLES: 42
+- Success (Normal): 3
+- Success (Expert): 3
+- Loop Failure (Normal): 3
+- Loop Failure (Expert): 3
+- Max Failures (Normal): 3
+- Max Failures (Expert): 3
+- Goal Infeasible (Normal): 3
+- Goal Infeasible (Expert): 3
+- Uncertainty/Missing Data: 3
+- Correction (Normal User): 3
+- Correction (Expert User): 3
+- Subgoal Explanation (Normal User): 3
+- Subgoal Explanation (Expert User): 3
+- Decision-Making Rationale (Normal User): 3
+- Decision-Making Rationale (Expert User): 3
+
+KEY PRINCIPLES DEMONSTRATED:
+1. Memory-grounded: All answers derive from episode data
+2. No hallucination: Never invent information not in memory
+3. User-adapted: Conversational for normal, technical for expert
+4. Progressive disclosure: Standard brief, detailed comprehensive
+5. Proper sentences: No colons, parentheses, or bullet points
+6. Connecting words: Flowing prose with proper conjunctions
+7. Uncertainty handling: Clearly state when information unavailable
+8. Decision-making transparency: Explain action selection using llm_rationale and llm_confidence from episode memory

@@ -1,0 +1,3119 @@
+{
+  "status": "candidate_exclusions_not_final_split",
+  "policy": "Conservative union of documented exclusions, development artifacts, mentions, and resolved smoke rows. Inventories and length audits alone never imply exposure.",
+  "canonical_trials": [
+    "trial_T20190906_161856_202281",
+    "trial_T20190906_172125_756234",
+    "trial_T20190906_180821_654558",
+    "trial_T20190906_182706_439184",
+    "trial_T20190906_185249_051254",
+    "trial_T20190906_185459_653538",
+    "trial_T20190906_191212_598810",
+    "trial_T20190906_191428_698859",
+    "trial_T20190906_192355_012668",
+    "trial_T20190906_193833_823990",
+    "trial_T20190906_194203_696787",
+    "trial_T20190906_194903_710920",
+    "trial_T20190906_195043_806438",
+    "trial_T20190906_195919_700947",
+    "trial_T20190906_200510_921496",
+    "trial_T20190906_201129_656124",
+    "trial_T20190906_201430_163470",
+    "trial_T20190906_201516_605693",
+    "trial_T20190906_202926_527010",
+    "trial_T20190906_203225_714252",
+    "trial_T20190906_203924_704982",
+    "trial_T20190906_212905_520044",
+    "trial_T20190907_011904_677307",
+    "trial_T20190907_020621_780624",
+    "trial_T20190907_025508_928110",
+    "trial_T20190907_041154_785948",
+    "trial_T20190907_065242_490083",
+    "trial_T20190907_065522_867032",
+    "trial_T20190907_074124_966890",
+    "trial_T20190907_075509_267502",
+    "trial_T20190907_085540_187425",
+    "trial_T20190907_102500_200675",
+    "trial_T20190907_103005_855069",
+    "trial_T20190907_114349_830414",
+    "trial_T20190907_120624_378547",
+    "trial_T20190907_121134_827602",
+    "trial_T20190907_121849_514225",
+    "trial_T20190907_121853_258663",
+    "trial_T20190907_122204_941737",
+    "trial_T20190907_123030_356914",
+    "trial_T20190907_152448_895790",
+    "trial_T20190907_153718_648592",
+    "trial_T20190907_155502_604907",
+    "trial_T20190907_161252_926204",
+    "trial_T20190907_161326_928347",
+    "trial_T20190907_164958_308793",
+    "trial_T20190907_165938_067897",
+    "trial_T20190907_174127_043461",
+    "trial_T20190907_180418_742691",
+    "trial_T20190907_181722_293203",
+    "trial_T20190907_181912_964375",
+    "trial_T20190907_182537_311747",
+    "trial_T20190907_185301_523291",
+    "trial_T20190907_193714_370263",
+    "trial_T20190907_203047_953959",
+    "trial_T20190907_211732_655276",
+    "trial_T20190907_212056_467170",
+    "trial_T20190907_221034_597780",
+    "trial_T20190907_221300_362511",
+    "trial_T20190907_223811_005665",
+    "trial_T20190907_224827_746945",
+    "trial_T20190907_230232_832893",
+    "trial_T20190907_230757_600146",
+    "trial_T20190907_231015_732698",
+    "trial_T20190907_231206_512424",
+    "trial_T20190907_232220_424547",
+    "trial_T20190907_233056_022802",
+    "trial_T20190907_233121_306180",
+    "trial_T20190907_235325_604362",
+    "trial_T20190908_015009_437240",
+    "trial_T20190908_021323_460782",
+    "trial_T20190908_023536_977733",
+    "trial_T20190908_030236_260368",
+    "trial_T20190908_032023_125360",
+    "trial_T20190908_033320_405582",
+    "trial_T20190908_035642_699545",
+    "trial_T20190908_043626_173426",
+    "trial_T20190908_045822_527043",
+    "trial_T20190908_051554_943566",
+    "trial_T20190908_052714_004152",
+    "trial_T20190908_054822_843675",
+    "trial_T20190908_070239_015678",
+    "trial_T20190908_071206_275997",
+    "trial_T20190908_073656_715770",
+    "trial_T20190908_082525_878826",
+    "trial_T20190908_102822_137277",
+    "trial_T20190908_112034_166152",
+    "trial_T20190908_113610_425142",
+    "trial_T20190908_114340_674467",
+    "trial_T20190908_115647_059946",
+    "trial_T20190908_120224_333615",
+    "trial_T20190908_123244_148243",
+    "trial_T20190908_125158_098734",
+    "trial_T20190908_130422_997962",
+    "trial_T20190908_131203_170721",
+    "trial_T20190908_132152_999725",
+    "trial_T20190908_133706_349398",
+    "trial_T20190908_134558_175024",
+    "trial_T20190908_135156_352630",
+    "trial_T20190908_142046_281296",
+    "trial_T20190908_143829_213070",
+    "trial_T20190908_144951_587345",
+    "trial_T20190908_154838_594672",
+    "trial_T20190908_155703_086493",
+    "trial_T20190908_164755_318548",
+    "trial_T20190908_165356_409247",
+    "trial_T20190908_171151_027975",
+    "trial_T20190908_174632_551228",
+    "trial_T20190908_175801_507648",
+    "trial_T20190908_184157_888194",
+    "trial_T20190908_192808_880740",
+    "trial_T20190908_194103_462677",
+    "trial_T20190908_200539_115276",
+    "trial_T20190908_235146_972017",
+    "trial_T20190909_004008_377860",
+    "trial_T20190909_005232_712180",
+    "trial_T20190909_005324_566431",
+    "trial_T20190909_010533_779015",
+    "trial_T20190909_010859_090150",
+    "trial_T20190909_012128_375274",
+    "trial_T20190909_013353_413841",
+    "trial_T20190909_013957_469124",
+    "trial_T20190909_014411_219923",
+    "trial_T20190909_014639_335717",
+    "trial_T20190909_020229_422932",
+    "trial_T20190909_031450_673795",
+    "trial_T20190909_032547_086565",
+    "trial_T20190909_034732_954625",
+    "trial_T20190909_044715_250790",
+    "trial_T20190909_044930_737199",
+    "trial_T20190909_055319_119903",
+    "trial_T20190909_060014_389023",
+    "trial_T20190909_062840_678854",
+    "trial_T20190909_063754_216554",
+    "trial_T20190909_081752_122600",
+    "trial_T20190909_085048_793292",
+    "trial_T20190909_085406_916808",
+    "trial_T20190909_085729_823246",
+    "trial_T20190909_090126_143408",
+    "trial_T20190909_091313_185407",
+    "trial_T20190909_100644_741963",
+    "trial_T20190909_101216_297477",
+    "trial_T20190909_102625_235688",
+    "trial_T20190909_103526_341991",
+    "trial_T20190909_103628_479585",
+    "trial_T20190909_110531_148235",
+    "trial_T20190909_110653_100811",
+    "trial_T20190909_114540_128185",
+    "trial_T20190909_114656_853216",
+    "trial_T20190909_120632_691361",
+    "trial_T20190909_121559_082363",
+    "trial_T20190909_121908_219603",
+    "trial_T20190909_122629_020439",
+    "trial_T20190909_124835_952557",
+    "trial_T20190909_124956_238640",
+    "trial_T20190909_125415_131061",
+    "trial_T20190909_145051_133749",
+    "trial_T20190909_213855_654145",
+    "trial_T20190910_073844_519611",
+    "trial_T20190910_111425_326630",
+    "trial_T20190910_173916_331859",
+    "trial_T20190910_181512_756517",
+    "trial_T20190910_192154_847276",
+    "trial_T20190910_225355_685877",
+    "trial_T20190911_195627_296974",
+    "trial_T20190911_195738_182185",
+    "trial_T20190911_215028_273273",
+    "trial_T20190911_233539_300314",
+    "trial_T20190913_062659_921275",
+    "trial_T20190918_163052_804353",
+    "trial_T20190918_192011_115694",
+    "trial_T20190919_004358_188128",
+    "trial_T20190919_014308_279954"
+  ],
+  "count": 173,
+  "sources": [
+    {
+      "path": "expanded_real_1416559/exclusions.json",
+      "category": "prior_documented_exclusion",
+      "sha256": "90e0262801342bc99db0106173b9303334b61d09d31b0e722b31faf420735580",
+      "canonical_trials": [
+        "trial_T20190906_161856_202281",
+        "trial_T20190906_172125_756234",
+        "trial_T20190906_180821_654558",
+        "trial_T20190906_182706_439184",
+        "trial_T20190906_185249_051254",
+        "trial_T20190906_185459_653538",
+        "trial_T20190906_191212_598810",
+        "trial_T20190906_191428_698859",
+        "trial_T20190906_192355_012668",
+        "trial_T20190906_193833_823990",
+        "trial_T20190906_194203_696787",
+        "trial_T20190906_194903_710920",
+        "trial_T20190906_195043_806438",
+        "trial_T20190906_195919_700947",
+        "trial_T20190906_201129_656124",
+        "trial_T20190906_201430_163470",
+        "trial_T20190906_201516_605693",
+        "trial_T20190906_202926_527010",
+        "trial_T20190906_203924_704982",
+        "trial_T20190906_212905_520044",
+        "trial_T20190907_011904_677307",
+        "trial_T20190907_020621_780624",
+        "trial_T20190907_025508_928110",
+        "trial_T20190907_041154_785948",
+        "trial_T20190907_065522_867032",
+        "trial_T20190907_074124_966890",
+        "trial_T20190907_085540_187425",
+        "trial_T20190907_102500_200675",
+        "trial_T20190907_103005_855069",
+        "trial_T20190907_114349_830414",
+        "trial_T20190907_120624_378547",
+        "trial_T20190907_121134_827602",
+        "trial_T20190907_121849_514225",
+        "trial_T20190907_121853_258663",
+        "trial_T20190907_122204_941737",
+        "trial_T20190907_123030_356914",
+        "trial_T20190907_152448_895790",
+        "trial_T20190907_153718_648592",
+        "trial_T20190907_155502_604907",
+        "trial_T20190907_161252_926204",
+        "trial_T20190907_161326_928347",
+        "trial_T20190907_164958_308793",
+        "trial_T20190907_174127_043461",
+        "trial_T20190907_180418_742691",
+        "trial_T20190907_181722_293203",
+        "trial_T20190907_181912_964375",
+        "trial_T20190907_182537_311747",
+        "trial_T20190907_185301_523291",
+        "trial_T20190907_193714_370263",
+        "trial_T20190907_203047_953959",
+        "trial_T20190907_211732_655276",
+        "trial_T20190907_221300_362511",
+        "trial_T20190907_224827_746945",
+        "trial_T20190907_230757_600146",
+        "trial_T20190907_231015_732698",
+        "trial_T20190907_231206_512424",
+        "trial_T20190907_233056_022802",
+        "trial_T20190907_233121_306180",
+        "trial_T20190907_235325_604362",
+        "trial_T20190908_015009_437240",
+        "trial_T20190908_021323_460782",
+        "trial_T20190908_023536_977733",
+        "trial_T20190908_030236_260368",
+        "trial_T20190908_033320_405582",
+        "trial_T20190908_035642_699545",
+        "trial_T20190908_043626_173426",
+        "trial_T20190908_045822_527043",
+        "trial_T20190908_051554_943566",
+        "trial_T20190908_054822_843675",
+        "trial_T20190908_070239_015678",
+        "trial_T20190908_071206_275997",
+        "trial_T20190908_073656_715770",
+        "trial_T20190908_082525_878826",
+        "trial_T20190908_102822_137277",
+        "trial_T20190908_112034_166152",
+        "trial_T20190908_113610_425142",
+        "trial_T20190908_114340_674467",
+        "trial_T20190908_115647_059946",
+        "trial_T20190908_120224_333615",
+        "trial_T20190908_123244_148243",
+        "trial_T20190908_125158_098734",
+        "trial_T20190908_130422_997962",
+        "trial_T20190908_132152_999725",
+        "trial_T20190908_133706_349398",
+        "trial_T20190908_135156_352630",
+        "trial_T20190908_142046_281296",
+        "trial_T20190908_143829_213070",
+        "trial_T20190908_144951_587345",
+        "trial_T20190908_164755_318548",
+        "trial_T20190908_165356_409247",
+        "trial_T20190908_171151_027975",
+        "trial_T20190908_174632_551228",
+        "trial_T20190908_175801_507648",
+        "trial_T20190908_184157_888194",
+        "trial_T20190908_192808_880740",
+        "trial_T20190908_194103_462677",
+        "trial_T20190908_200539_115276",
+        "trial_T20190908_235146_972017",
+        "trial_T20190909_004008_377860",
+        "trial_T20190909_005232_712180",
+        "trial_T20190909_005324_566431",
+        "trial_T20190909_010533_779015",
+        "trial_T20190909_010859_090150",
+        "trial_T20190909_012128_375274",
+        "trial_T20190909_013957_469124",
+        "trial_T20190909_014639_335717",
+        "trial_T20190909_020229_422932",
+        "trial_T20190909_032547_086565",
+        "trial_T20190909_034732_954625",
+        "trial_T20190909_044715_250790",
+        "trial_T20190909_044930_737199",
+        "trial_T20190909_060014_389023",
+        "trial_T20190909_062840_678854",
+        "trial_T20190909_081752_122600",
+        "trial_T20190909_085048_793292",
+        "trial_T20190909_085406_916808",
+        "trial_T20190909_085729_823246",
+        "trial_T20190909_090126_143408",
+        "trial_T20190909_101216_297477",
+        "trial_T20190909_102625_235688",
+        "trial_T20190909_103526_341991",
+        "trial_T20190909_103628_479585",
+        "trial_T20190909_110531_148235",
+        "trial_T20190909_110653_100811",
+        "trial_T20190909_114540_128185",
+        "trial_T20190909_114656_853216",
+        "trial_T20190909_120632_691361",
+        "trial_T20190909_121908_219603",
+        "trial_T20190909_122629_020439",
+        "trial_T20190909_124835_952557",
+        "trial_T20190909_124956_238640",
+        "trial_T20190909_125415_131061",
+        "trial_T20190909_145051_133749",
+        "trial_T20190909_213855_654145",
+        "trial_T20190910_073844_519611",
+        "trial_T20190910_173916_331859",
+        "trial_T20190910_181512_756517",
+        "trial_T20190910_192154_847276",
+        "trial_T20190911_195627_296974",
+        "trial_T20190911_195738_182185",
+        "trial_T20190911_215028_273273",
+        "trial_T20190911_233539_300314",
+        "trial_T20190913_062659_921275",
+        "trial_T20190918_163052_804353",
+        "trial_T20190918_192011_115694",
+        "trial_T20190919_014308_279954"
+      ]
+    },
+    {
+      "path": "answer_pilot_500152/answers.jsonl",
+      "category": "development_artifact",
+      "sha256": "01e023b78f611492cb3c06908c977a3696e4070fb3040363439e4f94f3501193",
+      "canonical_trials": [
+        "trial_T20190906_172125_756234",
+        "trial_T20190907_233121_306180",
+        "trial_T20190908_115647_059946",
+        "trial_T20190908_120224_333615",
+        "trial_T20190908_143829_213070",
+        "trial_T20190908_184157_888194",
+        "trial_T20190909_004008_377860",
+        "trial_T20190909_010859_090150",
+        "trial_T20190909_060014_389023",
+        "trial_T20190909_102625_235688",
+        "trial_T20190909_124956_238640",
+        "trial_T20190913_062659_921275"
+      ]
+    },
+    {
+      "path": "chat_questions_497987/session.json",
+      "category": "development_artifact",
+      "sha256": "4c27b4afb5e7879cb6f5ca95ac78b6f04096f3d7092e3260b762ccc178eb60ab",
+      "canonical_trials": [
+        "trial_T20190910_192154_847276"
+      ]
+    },
+    {
+      "path": "contract_pair_636823/answers.jsonl",
+      "category": "development_artifact",
+      "sha256": "a4f838c7a39418ffb3d3e84bd04f551e4eff5e8e3d954a90c7aec24774caf363",
+      "canonical_trials": [
+        "trial_T20190907_233121_306180",
+        "trial_T20190908_120224_333615",
+        "trial_T20190908_143829_213070",
+        "trial_T20190908_184157_888194",
+        "trial_T20190909_010859_090150",
+        "trial_T20190909_060014_389023",
+        "trial_T20190909_102625_235688",
+        "trial_T20190913_062659_921275"
+      ]
+    },
+    {
+      "path": "data_audit_275794/samples.jsonl",
+      "category": "development_artifact",
+      "sha256": "417e5f82bc245e7cd37064ca29221ace6017e8eef67daacd1253dc348d8e8d13",
+      "canonical_trials": [
+        "trial_T20190906_161856_202281",
+        "trial_T20190906_180821_654558",
+        "trial_T20190906_182706_439184",
+        "trial_T20190906_191212_598810",
+        "trial_T20190906_192355_012668",
+        "trial_T20190906_193833_823990",
+        "trial_T20190906_195043_806438",
+        "trial_T20190906_201516_605693",
+        "trial_T20190906_212905_520044",
+        "trial_T20190907_011904_677307",
+        "trial_T20190907_025508_928110",
+        "trial_T20190907_114349_830414",
+        "trial_T20190907_123030_356914",
+        "trial_T20190907_152448_895790",
+        "trial_T20190907_181722_293203",
+        "trial_T20190907_230757_600146",
+        "trial_T20190908_035642_699545",
+        "trial_T20190908_051554_943566",
+        "trial_T20190908_070239_015678",
+        "trial_T20190908_071206_275997",
+        "trial_T20190908_135156_352630",
+        "trial_T20190908_174632_551228",
+        "trial_T20190908_175801_507648",
+        "trial_T20190908_192808_880740",
+        "trial_T20190909_032547_086565",
+        "trial_T20190909_085406_916808",
+        "trial_T20190909_103628_479585",
+        "trial_T20190909_122629_020439",
+        "trial_T20190910_181512_756517"
+      ]
+    },
+    {
+      "path": "expanded_real_1416559/inputs.json",
+      "category": "development_artifact",
+      "sha256": "770600fce7cc7c9c09e92b38518671f5165d531dae5eeee7274caa461f4818be",
+      "canonical_trials": [
+        "trial_T20190906_200510_921496",
+        "trial_T20190906_203225_714252",
+        "trial_T20190907_065242_490083",
+        "trial_T20190907_075509_267502",
+        "trial_T20190907_212056_467170",
+        "trial_T20190907_221034_597780",
+        "trial_T20190907_223811_005665",
+        "trial_T20190907_232220_424547",
+        "trial_T20190908_032023_125360",
+        "trial_T20190908_052714_004152",
+        "trial_T20190908_131203_170721",
+        "trial_T20190908_134558_175024",
+        "trial_T20190908_155703_086493",
+        "trial_T20190909_014411_219923",
+        "trial_T20190909_031450_673795",
+        "trial_T20190909_055319_119903",
+        "trial_T20190909_091313_185407",
+        "trial_T20190909_100644_741963",
+        "trial_T20190910_111425_326630",
+        "trial_T20190919_004358_188128"
+      ]
+    },
+    {
+      "path": "matched_real_1135794/inputs.json",
+      "category": "development_artifact",
+      "sha256": "5e734fe34f525fa7059eb50e93b59da90562ed35992482f111f542374337b734",
+      "canonical_trials": [
+        "trial_T20190907_233121_306180",
+        "trial_T20190908_120224_333615",
+        "trial_T20190908_184157_888194"
+      ]
+    },
+    {
+      "path": "matched_real_pilot_20260929/inputs.json",
+      "category": "development_artifact",
+      "sha256": "5e734fe34f525fa7059eb50e93b59da90562ed35992482f111f542374337b734",
+      "canonical_trials": [
+        "trial_T20190907_233121_306180",
+        "trial_T20190908_120224_333615",
+        "trial_T20190908_184157_888194"
+      ]
+    },
+    {
+      "path": "protocol_audit_279587/review_samples.jsonl",
+      "category": "development_artifact",
+      "sha256": "c6e05569d07d8c771af5e22db9d58ce38171f34e3627d4ee915467ea8a98524f",
+      "canonical_trials": [
+        "trial_T20190906_172125_756234",
+        "trial_T20190906_185249_051254",
+        "trial_T20190906_185459_653538",
+        "trial_T20190906_191428_698859",
+        "trial_T20190906_194903_710920",
+        "trial_T20190906_201129_656124",
+        "trial_T20190906_202926_527010",
+        "trial_T20190907_020621_780624",
+        "trial_T20190907_041154_785948",
+        "trial_T20190907_065522_867032",
+        "trial_T20190907_074124_966890",
+        "trial_T20190907_085540_187425",
+        "trial_T20190907_102500_200675",
+        "trial_T20190907_103005_855069",
+        "trial_T20190907_120624_378547",
+        "trial_T20190907_153718_648592",
+        "trial_T20190907_155502_604907",
+        "trial_T20190907_161252_926204",
+        "trial_T20190907_161326_928347",
+        "trial_T20190907_180418_742691",
+        "trial_T20190907_181912_964375",
+        "trial_T20190907_182537_311747",
+        "trial_T20190907_211732_655276",
+        "trial_T20190907_233121_306180",
+        "trial_T20190908_021323_460782",
+        "trial_T20190908_023536_977733",
+        "trial_T20190908_030236_260368",
+        "trial_T20190908_043626_173426",
+        "trial_T20190908_073656_715770",
+        "trial_T20190908_102822_137277",
+        "trial_T20190908_112034_166152",
+        "trial_T20190908_113610_425142",
+        "trial_T20190908_114340_674467",
+        "trial_T20190908_115647_059946",
+        "trial_T20190908_120224_333615",
+        "trial_T20190908_130422_997962",
+        "trial_T20190908_143829_213070",
+        "trial_T20190908_144951_587345",
+        "trial_T20190908_171151_027975",
+        "trial_T20190908_184157_888194",
+        "trial_T20190908_200539_115276",
+        "trial_T20190909_004008_377860",
+        "trial_T20190909_005232_712180",
+        "trial_T20190909_005324_566431",
+        "trial_T20190909_010533_779015",
+        "trial_T20190909_010859_090150",
+        "trial_T20190909_013957_469124",
+        "trial_T20190909_014639_335717",
+        "trial_T20190909_020229_422932",
+        "trial_T20190909_044930_737199",
+        "trial_T20190909_060014_389023",
+        "trial_T20190909_062840_678854",
+        "trial_T20190909_085048_793292",
+        "trial_T20190909_085729_823246",
+        "trial_T20190909_090126_143408",
+        "trial_T20190909_101216_297477",
+        "trial_T20190909_102625_235688",
+        "trial_T20190909_103526_341991",
+        "trial_T20190909_110653_100811",
+        "trial_T20190909_114656_853216",
+        "trial_T20190909_120632_691361",
+        "trial_T20190909_121908_219603",
+        "trial_T20190909_124835_952557",
+        "trial_T20190909_124956_238640",
+        "trial_T20190909_125415_131061",
+        "trial_T20190909_213855_654145",
+        "trial_T20190910_173916_331859",
+        "trial_T20190911_195627_296974",
+        "trial_T20190913_062659_921275",
+        "trial_T20190918_192011_115694",
+        "trial_T20190919_014308_279954"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/episodes/D01.json",
+      "category": "development_artifact",
+      "sha256": "f93e20e4eced9e4c5d6fb0bfc164ca90176791524ca425e23d30020555b77a70",
+      "canonical_trials": [
+        "trial_T20190907_233121_306180"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/episodes/D02.json",
+      "category": "development_artifact",
+      "sha256": "73aaf0d6a412c902d60510fa01224045e9cfae0d2eba0371cb8a342633ad8ef0",
+      "canonical_trials": [
+        "trial_T20190908_120224_333615"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/episodes/D03.json",
+      "category": "development_artifact",
+      "sha256": "5b6cd3dad61e001cad28a18b14e53becfc01dc3cee3223950bb3bac980b51fbc",
+      "canonical_trials": [
+        "trial_T20190909_124956_238640"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/episodes/D04.json",
+      "category": "development_artifact",
+      "sha256": "a779cdf8f96cf04888fe19c5c12e0d3eeaa007d6f1f8d33c2aa9e3b1f7137341",
+      "canonical_trials": [
+        "trial_T20190908_184157_888194"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/episodes/D05.json",
+      "category": "development_artifact",
+      "sha256": "0f91f0cf96ef021061c1134b01079699b3e4823853b6d99c80147ae53add76c7",
+      "canonical_trials": [
+        "trial_T20190909_102625_235688"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/episodes/D06.json",
+      "category": "development_artifact",
+      "sha256": "1ba2edae92827c0d631ee606940086b245fd08773b32f0972712df067ed9382b",
+      "canonical_trials": [
+        "trial_T20190909_004008_377860"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/episodes/D07.json",
+      "category": "development_artifact",
+      "sha256": "b3e598393b3094196785be12f1ef6d392fcf4382e40c3d6f68e334cba605c55f",
+      "canonical_trials": [
+        "trial_T20190908_115647_059946"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/episodes/D08.json",
+      "category": "development_artifact",
+      "sha256": "d37bb938410edf02743534aecdc9f1da69f83ed7d6fab7b87ee0370d15efce40",
+      "canonical_trials": [
+        "trial_T20190908_143829_213070"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/episodes/D09.json",
+      "category": "development_artifact",
+      "sha256": "ea430814011112f3559bdcf40e84daf1a53901ffdbfece458e076263ed1a1952",
+      "canonical_trials": [
+        "trial_T20190909_010859_090150"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/episodes/D10.json",
+      "category": "development_artifact",
+      "sha256": "5c189c82a4073b75e1a4c24d553d50e19a2ddf9dea508d193dd95b299bdea81c",
+      "canonical_trials": [
+        "trial_T20190909_060014_389023"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/episodes/D11.json",
+      "category": "development_artifact",
+      "sha256": "7b70d3f3a15a0dc10a97c1e501b0086e33d3feac2e079502f2a1bdf4462bce3e",
+      "canonical_trials": [
+        "trial_T20190906_172125_756234"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/episodes/D12.json",
+      "category": "development_artifact",
+      "sha256": "44ff958f18b800beb4dae8f7a772a18a483572b6872c31db7428fed08c0a000d",
+      "canonical_trials": [
+        "trial_T20190913_062659_921275"
+      ]
+    },
+    {
+      "path": "question_pilot_20260922/review.json",
+      "category": "development_artifact",
+      "sha256": "07ef371caa559506c69da783b7e120d92ad4c98d0a51cf1eadd36f512d9e82fe",
+      "canonical_trials": [
+        "trial_T20190906_172125_756234",
+        "trial_T20190907_233121_306180",
+        "trial_T20190908_115647_059946",
+        "trial_T20190908_120224_333615",
+        "trial_T20190908_143829_213070",
+        "trial_T20190908_184157_888194",
+        "trial_T20190909_004008_377860",
+        "trial_T20190909_010859_090150",
+        "trial_T20190909_060014_389023",
+        "trial_T20190909_102625_235688",
+        "trial_T20190909_124956_238640",
+        "trial_T20190913_062659_921275"
+      ]
+    },
+    {
+      "path": "raw_goal_trace_sample.json",
+      "category": "development_artifact",
+      "sha256": "97b38187ef92b87827f7b83c8fa3d76f79abae69ca5e9e9c398c692de8201aa3",
+      "canonical_trials": [
+        "trial_T20190907_233056_022802"
+      ]
+    },
+    {
+      "path": "replay_extracted_sample.json",
+      "category": "development_artifact",
+      "sha256": "9e8b7f6776faec5b3a9d56128c5964ff4dc80c3de8e6496c3391ffffb213e82e",
+      "canonical_trials": [
+        "trial_T20190909_044715_250790"
+      ]
+    },
+    {
+      "path": "replay_raw_sample.json",
+      "category": "development_artifact",
+      "sha256": "781463b5944ac20085ae028c9b53b3159d3d99495c28d1ac0e005e1298b89cd3",
+      "canonical_trials": [
+        "trial_T20190909_044715_250790"
+      ]
+    },
+    {
+      "path": "semantic_requests.json",
+      "category": "development_artifact",
+      "sha256": "f3406b2d7d5beeb3ff84d2a9154daa27a3db77a4d453ed8cea96a4d4214d93c9",
+      "canonical_trials": [
+        "trial_T20190906_172125_756234",
+        "trial_T20190907_085540_187425",
+        "trial_T20190907_120624_378547",
+        "trial_T20190907_153718_648592",
+        "trial_T20190908_043626_173426",
+        "trial_T20190908_115647_059946",
+        "trial_T20190908_120224_333615",
+        "trial_T20190908_143829_213070",
+        "trial_T20190908_171151_027975",
+        "trial_T20190908_184157_888194",
+        "trial_T20190909_010859_090150",
+        "trial_T20190909_020229_422932",
+        "trial_T20190909_060014_389023",
+        "trial_T20190909_062840_678854",
+        "trial_T20190909_101216_297477",
+        "trial_T20190909_102625_235688",
+        "trial_T20190909_124956_238640",
+        "trial_T20190911_195627_296974",
+        "trial_T20190913_062659_921275"
+      ]
+    },
+    {
+      "path": "six_modes_497431/answers.jsonl",
+      "category": "development_artifact",
+      "sha256": "d595f40d98c3e53985bf58310936a8c4e96d36f877881c47cb7bd523f7d88cb8",
+      "canonical_trials": [
+        "trial_T20190908_120224_333615"
+      ]
+    },
+    {
+      "path": "six_modes_4b_497624/answers.jsonl",
+      "category": "development_artifact",
+      "sha256": "030c83bd7aa143f8eff0ecd763146e8597ee63902318494f530c9412031e229a",
+      "canonical_trials": [
+        "trial_T20190908_120224_333615"
+      ]
+    },
+    {
+      "path": "teacher_review_280320.jsonl",
+      "category": "development_artifact",
+      "sha256": "23cdc927798ae2272657e138cd33b19dad6e64a78d43024fa2cbeca80ebafa2d",
+      "canonical_trials": [
+        "trial_T20190906_194203_696787",
+        "trial_T20190906_195919_700947",
+        "trial_T20190906_201430_163470",
+        "trial_T20190906_203924_704982",
+        "trial_T20190907_121134_827602",
+        "trial_T20190907_121849_514225",
+        "trial_T20190907_121853_258663",
+        "trial_T20190907_122204_941737",
+        "trial_T20190907_161252_926204",
+        "trial_T20190907_164958_308793",
+        "trial_T20190907_185301_523291",
+        "trial_T20190907_193714_370263",
+        "trial_T20190907_203047_953959",
+        "trial_T20190907_221300_362511",
+        "trial_T20190907_224827_746945",
+        "trial_T20190907_231015_732698",
+        "trial_T20190907_231206_512424",
+        "trial_T20190907_235325_604362",
+        "trial_T20190908_015009_437240",
+        "trial_T20190908_033320_405582",
+        "trial_T20190908_045822_527043",
+        "trial_T20190908_054822_843675",
+        "trial_T20190908_082525_878826",
+        "trial_T20190908_112034_166152",
+        "trial_T20190908_123244_148243",
+        "trial_T20190908_125158_098734",
+        "trial_T20190908_132152_999725",
+        "trial_T20190908_133706_349398",
+        "trial_T20190908_142046_281296",
+        "trial_T20190908_164755_318548",
+        "trial_T20190908_165356_409247",
+        "trial_T20190908_194103_462677",
+        "trial_T20190908_235146_972017",
+        "trial_T20190909_012128_375274",
+        "trial_T20190909_014639_335717",
+        "trial_T20190909_034732_954625",
+        "trial_T20190909_081752_122600",
+        "trial_T20190909_110531_148235",
+        "trial_T20190909_114540_128185",
+        "trial_T20190909_145051_133749",
+        "trial_T20190910_073844_519611",
+        "trial_T20190911_195738_182185",
+        "trial_T20190911_215028_273273",
+        "trial_T20190911_233539_300314",
+        "trial_T20190918_163052_804353"
+      ]
+    },
+    {
+      "path": "test_trial_input.json",
+      "category": "development_artifact",
+      "sha256": "1c36b58a685d4856934d204e3d3304434cb816692840ccc6fc2348816a40826a",
+      "canonical_trials": [
+        "trial_T20190907_041154_785948"
+      ]
+    },
+    {
+      "path": "CAMPAIGN_READINESS.md",
+      "category": "documented_mention_requires_context",
+      "sha256": "fda047449686555a77f97b7f8cf07daf833fcde5dd624d18f6bbcfd1e2d5f66b",
+      "canonical_trials": [
+        "trial_T20190909_044715_250790"
+      ]
+    },
+    {
+      "path": "DATA_AUDIT_STATUS.md",
+      "category": "documented_mention_requires_context",
+      "sha256": "736934f004482fd316d3071ff2c9b3443f79b8de0abff7cbf6170f0c18d779d5",
+      "canonical_trials": [
+        "trial_T20190907_174127_043461",
+        "trial_T20190910_181512_756517"
+      ]
+    },
+    {
+      "path": "FIDELITY_PROTOCOL.md",
+      "category": "documented_mention_requires_context",
+      "sha256": "122634af1ba44d82d15a9568539992f70339b2ee45f543d93485131868b7d2ba",
+      "canonical_trials": [
+        "trial_T20190909_044715_250790"
+      ]
+    },
+    {
+      "path": "FOLLOWUP.md",
+      "category": "documented_mention_requires_context",
+      "sha256": "28040f6d6a13a9278c3045bd01344c7e8d24f227b6cd0eb9839e51f21956dfea",
+      "canonical_trials": [
+        "trial_T20190909_044715_250790",
+        "trial_T20190910_192154_847276"
+      ]
+    },
+    {
+      "path": "PROTOCOL_PROGRESS.md",
+      "category": "documented_mention_requires_context",
+      "sha256": "7a074255e91053d1790d9d4b65a38652b3f11ca8dd734ea2257c140d469fa963",
+      "canonical_trials": [
+        "trial_T20190907_041154_785948",
+        "trial_T20190909_044715_250790"
+      ]
+    },
+    {
+      "path": "REAL_FIDELITY_REVIEW.md",
+      "category": "documented_mention_requires_context",
+      "sha256": "c46847dc04f250261311863baed0909dca5ef2aa3df343eaeba46188e685cd65",
+      "canonical_trials": [
+        "trial_T20190908_021323_460782"
+      ]
+    },
+    {
+      "path": "REPLAY_AUDIT_DECISION.md",
+      "category": "documented_mention_requires_context",
+      "sha256": "4755d7840f30d68802ec8f939f73c07d234d3738f378bf7eab6bc6e94a225936",
+      "canonical_trials": [
+        "trial_T20190909_044715_250790"
+      ]
+    },
+    {
+      "path": "response_smoke_280006_config.json",
+      "category": "smoke_selected_rows",
+      "sha256": "26246b7d7890459dc34a9f9f08653e01275eaa2fa46546da4551d85792c7e255",
+      "canonical_trials": [
+        "trial_T20190907_165938_067897",
+        "trial_T20190907_230232_832893",
+        "trial_T20190908_154838_594672",
+        "trial_T20190909_013353_413841",
+        "trial_T20190909_063754_216554",
+        "trial_T20190909_121559_082363",
+        "trial_T20190910_225355_685877"
+      ]
+    },
+    {
+      "path": "llama_response_280129_1_config.json",
+      "category": "smoke_selected_rows",
+      "sha256": "1205e2dc20991de2b2ae40949a7a2750a6793b95ac6c93142d97277c980d0011",
+      "canonical_trials": [
+        "trial_T20190907_165938_067897",
+        "trial_T20190907_230232_832893",
+        "trial_T20190908_154838_594672",
+        "trial_T20190909_013353_413841",
+        "trial_T20190909_063754_216554",
+        "trial_T20190909_121559_082363",
+        "trial_T20190910_225355_685877"
+      ]
+    },
+    {
+      "path": "falcon_bridge_282754_config.json",
+      "category": "smoke_selected_rows",
+      "sha256": "7b2d6e762d7d9527371aa11fc5731bc6a3d3fd6491987d36258b1b6fec585b71",
+      "canonical_trials": [
+        "trial_T20190907_165938_067897",
+        "trial_T20190907_230232_832893",
+        "trial_T20190908_154838_594672",
+        "trial_T20190909_013353_413841",
+        "trial_T20190909_063754_216554",
+        "trial_T20190909_121559_082363",
+        "trial_T20190910_225355_685877"
+      ]
+    }
+  ],
+  "trial_provenance": {
+    "trial_T20190906_161856_202281": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_172125_756234": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "answer_pilot_500152/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/episodes/D11.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/review.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_180821_654558": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_182706_439184": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_185249_051254": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_185459_653538": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_191212_598810": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_191428_698859": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_192355_012668": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_193833_823990": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_194203_696787": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_194903_710920": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_195043_806438": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_195919_700947": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_200510_921496": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_201129_656124": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_201430_163470": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_201516_605693": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_202926_527010": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_203225_714252": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_203924_704982": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190906_212905_520044": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_011904_677307": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_020621_780624": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_025508_928110": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_041154_785948": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "test_trial_input.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "PROTOCOL_PROGRESS.md",
+        "category": "documented_mention_requires_context"
+      }
+    ],
+    "trial_T20190907_065242_490083": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_065522_867032": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_074124_966890": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_075509_267502": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_085540_187425": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_102500_200675": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_103005_855069": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_114349_830414": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_120624_378547": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_121134_827602": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_121849_514225": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_121853_258663": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_122204_941737": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_123030_356914": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_152448_895790": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_153718_648592": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_155502_604907": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_161252_926204": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_161326_928347": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_164958_308793": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_165938_067897": [
+      {
+        "path": "response_smoke_280006_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "llama_response_280129_1_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "falcon_bridge_282754_config.json",
+        "category": "smoke_selected_rows"
+      }
+    ],
+    "trial_T20190907_174127_043461": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "DATA_AUDIT_STATUS.md",
+        "category": "documented_mention_requires_context"
+      }
+    ],
+    "trial_T20190907_180418_742691": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_181722_293203": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_181912_964375": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_182537_311747": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_185301_523291": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_193714_370263": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_203047_953959": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_211732_655276": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_212056_467170": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_221034_597780": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_221300_362511": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_223811_005665": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_224827_746945": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_230232_832893": [
+      {
+        "path": "response_smoke_280006_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "llama_response_280129_1_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "falcon_bridge_282754_config.json",
+        "category": "smoke_selected_rows"
+      }
+    ],
+    "trial_T20190907_230757_600146": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_231015_732698": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_231206_512424": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_232220_424547": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_233056_022802": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "raw_goal_trace_sample.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_233121_306180": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "answer_pilot_500152/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "contract_pair_636823/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "matched_real_1135794/inputs.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "matched_real_pilot_20260929/inputs.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/episodes/D01.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/review.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190907_235325_604362": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_015009_437240": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_021323_460782": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "REAL_FIDELITY_REVIEW.md",
+        "category": "documented_mention_requires_context"
+      }
+    ],
+    "trial_T20190908_023536_977733": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_030236_260368": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_032023_125360": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_033320_405582": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_035642_699545": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_043626_173426": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_045822_527043": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_051554_943566": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_052714_004152": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_054822_843675": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_070239_015678": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_071206_275997": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_073656_715770": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_082525_878826": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_102822_137277": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_112034_166152": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_113610_425142": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_114340_674467": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_115647_059946": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "answer_pilot_500152/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/episodes/D07.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/review.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_120224_333615": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "answer_pilot_500152/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "contract_pair_636823/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "matched_real_1135794/inputs.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "matched_real_pilot_20260929/inputs.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/episodes/D02.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/review.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "six_modes_497431/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "six_modes_4b_497624/answers.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_123244_148243": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_125158_098734": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_130422_997962": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_131203_170721": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_132152_999725": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_133706_349398": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_134558_175024": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_135156_352630": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_142046_281296": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_143829_213070": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "answer_pilot_500152/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "contract_pair_636823/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/episodes/D08.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/review.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_144951_587345": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_154838_594672": [
+      {
+        "path": "response_smoke_280006_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "llama_response_280129_1_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "falcon_bridge_282754_config.json",
+        "category": "smoke_selected_rows"
+      }
+    ],
+    "trial_T20190908_155703_086493": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_164755_318548": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_165356_409247": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_171151_027975": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_174632_551228": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_175801_507648": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_184157_888194": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "answer_pilot_500152/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "contract_pair_636823/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "matched_real_1135794/inputs.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "matched_real_pilot_20260929/inputs.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/episodes/D04.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/review.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_192808_880740": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_194103_462677": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_200539_115276": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190908_235146_972017": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_004008_377860": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "answer_pilot_500152/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/episodes/D06.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/review.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_005232_712180": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_005324_566431": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_010533_779015": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_010859_090150": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "answer_pilot_500152/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "contract_pair_636823/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/episodes/D09.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/review.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_012128_375274": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_013353_413841": [
+      {
+        "path": "response_smoke_280006_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "llama_response_280129_1_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "falcon_bridge_282754_config.json",
+        "category": "smoke_selected_rows"
+      }
+    ],
+    "trial_T20190909_013957_469124": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_014411_219923": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_014639_335717": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_020229_422932": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_031450_673795": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_032547_086565": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_034732_954625": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_044715_250790": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "replay_extracted_sample.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "replay_raw_sample.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "CAMPAIGN_READINESS.md",
+        "category": "documented_mention_requires_context"
+      },
+      {
+        "path": "FIDELITY_PROTOCOL.md",
+        "category": "documented_mention_requires_context"
+      },
+      {
+        "path": "FOLLOWUP.md",
+        "category": "documented_mention_requires_context"
+      },
+      {
+        "path": "PROTOCOL_PROGRESS.md",
+        "category": "documented_mention_requires_context"
+      },
+      {
+        "path": "REPLAY_AUDIT_DECISION.md",
+        "category": "documented_mention_requires_context"
+      }
+    ],
+    "trial_T20190909_044930_737199": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_055319_119903": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_060014_389023": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "answer_pilot_500152/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "contract_pair_636823/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/episodes/D10.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/review.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_062840_678854": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_063754_216554": [
+      {
+        "path": "response_smoke_280006_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "llama_response_280129_1_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "falcon_bridge_282754_config.json",
+        "category": "smoke_selected_rows"
+      }
+    ],
+    "trial_T20190909_081752_122600": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_085048_793292": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_085406_916808": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_085729_823246": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_090126_143408": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_091313_185407": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_100644_741963": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_101216_297477": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_102625_235688": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "answer_pilot_500152/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "contract_pair_636823/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/episodes/D05.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/review.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_103526_341991": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_103628_479585": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_110531_148235": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_110653_100811": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_114540_128185": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_114656_853216": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_120632_691361": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_121559_082363": [
+      {
+        "path": "response_smoke_280006_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "llama_response_280129_1_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "falcon_bridge_282754_config.json",
+        "category": "smoke_selected_rows"
+      }
+    ],
+    "trial_T20190909_121908_219603": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_122629_020439": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_124835_952557": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_124956_238640": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "answer_pilot_500152/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/episodes/D03.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/review.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_125415_131061": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_145051_133749": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190909_213855_654145": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190910_073844_519611": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190910_111425_326630": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190910_173916_331859": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190910_181512_756517": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "data_audit_275794/samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "DATA_AUDIT_STATUS.md",
+        "category": "documented_mention_requires_context"
+      }
+    ],
+    "trial_T20190910_192154_847276": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "chat_questions_497987/session.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "FOLLOWUP.md",
+        "category": "documented_mention_requires_context"
+      }
+    ],
+    "trial_T20190910_225355_685877": [
+      {
+        "path": "response_smoke_280006_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "llama_response_280129_1_config.json",
+        "category": "smoke_selected_rows"
+      },
+      {
+        "path": "falcon_bridge_282754_config.json",
+        "category": "smoke_selected_rows"
+      }
+    ],
+    "trial_T20190911_195627_296974": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190911_195738_182185": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190911_215028_273273": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190911_233539_300314": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190913_062659_921275": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "answer_pilot_500152/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "contract_pair_636823/answers.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/episodes/D12.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "question_pilot_20260922/review.json",
+        "category": "development_artifact"
+      },
+      {
+        "path": "semantic_requests.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190918_163052_804353": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "teacher_review_280320.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190918_192011_115694": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190919_004358_188128": [
+      {
+        "path": "expanded_real_1416559/inputs.json",
+        "category": "development_artifact"
+      }
+    ],
+    "trial_T20190919_014308_279954": [
+      {
+        "path": "expanded_real_1416559/exclusions.json",
+        "category": "prior_documented_exclusion"
+      },
+      {
+        "path": "protocol_audit_279587/review_samples.jsonl",
+        "category": "development_artifact"
+      }
+    ]
+  },
+  "split_summary": {
+    "eval": {
+      "audited_trials": 505,
+      "candidate_exclusions": 36,
+      "remaining_before_length_filter": 469,
+      "excluded_trials": [
+        "trial_T20190906_185459_653538",
+        "trial_T20190906_194903_710920",
+        "trial_T20190906_195919_700947",
+        "trial_T20190906_202926_527010",
+        "trial_T20190907_065522_867032",
+        "trial_T20190907_074124_966890",
+        "trial_T20190907_103005_855069",
+        "trial_T20190907_122204_941737",
+        "trial_T20190907_161252_926204",
+        "trial_T20190907_221300_362511",
+        "trial_T20190907_230232_832893",
+        "trial_T20190907_231206_512424",
+        "trial_T20190907_233056_022802",
+        "trial_T20190908_023536_977733",
+        "trial_T20190908_073656_715770",
+        "trial_T20190908_112034_166152",
+        "trial_T20190908_113610_425142",
+        "trial_T20190908_114340_674467",
+        "trial_T20190908_132152_999725",
+        "trial_T20190908_142046_281296",
+        "trial_T20190908_144951_587345",
+        "trial_T20190909_014639_335717",
+        "trial_T20190909_044715_250790",
+        "trial_T20190909_063754_216554",
+        "trial_T20190909_090126_143408",
+        "trial_T20190909_103526_341991",
+        "trial_T20190909_103628_479585",
+        "trial_T20190909_110531_148235",
+        "trial_T20190909_120632_691361",
+        "trial_T20190909_121559_082363",
+        "trial_T20190909_121908_219603",
+        "trial_T20190909_124835_952557",
+        "trial_T20190909_125415_131061",
+        "trial_T20190909_213855_654145",
+        "trial_T20190910_173916_331859",
+        "trial_T20190918_192011_115694"
+      ]
+    },
+    "test": {
+      "audited_trials": 891,
+      "candidate_exclusions": 49,
+      "remaining_before_length_filter": 842,
+      "excluded_trials": [
+        "trial_T20190906_185249_051254",
+        "trial_T20190906_191428_698859",
+        "trial_T20190906_192355_012668",
+        "trial_T20190906_193833_823990",
+        "trial_T20190906_195043_806438",
+        "trial_T20190906_201129_656124",
+        "trial_T20190906_201430_163470",
+        "trial_T20190906_212905_520044",
+        "trial_T20190907_020621_780624",
+        "trial_T20190907_025508_928110",
+        "trial_T20190907_041154_785948",
+        "trial_T20190907_102500_200675",
+        "trial_T20190907_114349_830414",
+        "trial_T20190907_121849_514225",
+        "trial_T20190907_123030_356914",
+        "trial_T20190907_152448_895790",
+        "trial_T20190907_155502_604907",
+        "trial_T20190907_161326_928347",
+        "trial_T20190907_180418_742691",
+        "trial_T20190907_181722_293203",
+        "trial_T20190907_181912_964375",
+        "trial_T20190907_182537_311747",
+        "trial_T20190907_193714_370263",
+        "trial_T20190907_211732_655276",
+        "trial_T20190907_231015_732698",
+        "trial_T20190908_030236_260368",
+        "trial_T20190908_033320_405582",
+        "trial_T20190908_045822_527043",
+        "trial_T20190908_054822_843675",
+        "trial_T20190908_070239_015678",
+        "trial_T20190908_071206_275997",
+        "trial_T20190908_102822_137277",
+        "trial_T20190908_130422_997962",
+        "trial_T20190908_133706_349398",
+        "trial_T20190908_164755_318548",
+        "trial_T20190908_165356_409247",
+        "trial_T20190908_174632_551228",
+        "trial_T20190908_194103_462677",
+        "trial_T20190908_200539_115276",
+        "trial_T20190909_005232_712180",
+        "trial_T20190909_005324_566431",
+        "trial_T20190909_010533_779015",
+        "trial_T20190909_013957_469124",
+        "trial_T20190909_044930_737199",
+        "trial_T20190909_085048_793292",
+        "trial_T20190909_114656_853216",
+        "trial_T20190910_073844_519611",
+        "trial_T20190911_215028_273273",
+        "trial_T20190919_014308_279954"
+      ]
+    },
+    "train": {
+      "audited_trials": 6568,
+      "candidate_exclusions": 88,
+      "remaining_before_length_filter": 6480,
+      "excluded_trials": [
+        "trial_T20190906_161856_202281",
+        "trial_T20190906_172125_756234",
+        "trial_T20190906_180821_654558",
+        "trial_T20190906_182706_439184",
+        "trial_T20190906_191212_598810",
+        "trial_T20190906_194203_696787",
+        "trial_T20190906_200510_921496",
+        "trial_T20190906_201516_605693",
+        "trial_T20190906_203225_714252",
+        "trial_T20190906_203924_704982",
+        "trial_T20190907_011904_677307",
+        "trial_T20190907_065242_490083",
+        "trial_T20190907_075509_267502",
+        "trial_T20190907_085540_187425",
+        "trial_T20190907_120624_378547",
+        "trial_T20190907_121134_827602",
+        "trial_T20190907_121853_258663",
+        "trial_T20190907_153718_648592",
+        "trial_T20190907_164958_308793",
+        "trial_T20190907_165938_067897",
+        "trial_T20190907_174127_043461",
+        "trial_T20190907_185301_523291",
+        "trial_T20190907_203047_953959",
+        "trial_T20190907_212056_467170",
+        "trial_T20190907_221034_597780",
+        "trial_T20190907_223811_005665",
+        "trial_T20190907_224827_746945",
+        "trial_T20190907_230757_600146",
+        "trial_T20190907_232220_424547",
+        "trial_T20190907_233121_306180",
+        "trial_T20190907_235325_604362",
+        "trial_T20190908_015009_437240",
+        "trial_T20190908_021323_460782",
+        "trial_T20190908_032023_125360",
+        "trial_T20190908_035642_699545",
+        "trial_T20190908_043626_173426",
+        "trial_T20190908_051554_943566",
+        "trial_T20190908_052714_004152",
+        "trial_T20190908_082525_878826",
+        "trial_T20190908_115647_059946",
+        "trial_T20190908_120224_333615",
+        "trial_T20190908_123244_148243",
+        "trial_T20190908_125158_098734",
+        "trial_T20190908_131203_170721",
+        "trial_T20190908_134558_175024",
+        "trial_T20190908_135156_352630",
+        "trial_T20190908_143829_213070",
+        "trial_T20190908_154838_594672",
+        "trial_T20190908_155703_086493",
+        "trial_T20190908_171151_027975",
+        "trial_T20190908_175801_507648",
+        "trial_T20190908_184157_888194",
+        "trial_T20190908_192808_880740",
+        "trial_T20190908_235146_972017",
+        "trial_T20190909_004008_377860",
+        "trial_T20190909_010859_090150",
+        "trial_T20190909_012128_375274",
+        "trial_T20190909_013353_413841",
+        "trial_T20190909_014411_219923",
+        "trial_T20190909_020229_422932",
+        "trial_T20190909_031450_673795",
+        "trial_T20190909_032547_086565",
+        "trial_T20190909_034732_954625",
+        "trial_T20190909_055319_119903",
+        "trial_T20190909_060014_389023",
+        "trial_T20190909_062840_678854",
+        "trial_T20190909_081752_122600",
+        "trial_T20190909_085406_916808",
+        "trial_T20190909_085729_823246",
+        "trial_T20190909_091313_185407",
+        "trial_T20190909_100644_741963",
+        "trial_T20190909_101216_297477",
+        "trial_T20190909_102625_235688",
+        "trial_T20190909_110653_100811",
+        "trial_T20190909_114540_128185",
+        "trial_T20190909_122629_020439",
+        "trial_T20190909_124956_238640",
+        "trial_T20190909_145051_133749",
+        "trial_T20190910_111425_326630",
+        "trial_T20190910_181512_756517",
+        "trial_T20190910_192154_847276",
+        "trial_T20190910_225355_685877",
+        "trial_T20190911_195627_296974",
+        "trial_T20190911_195738_182185",
+        "trial_T20190911_233539_300314",
+        "trial_T20190913_062659_921275",
+        "trial_T20190918_163052_804353",
+        "trial_T20190919_004358_188128"
+      ]
+    }
+  },
+  "split_index": {
+    "path": "full_context_279636_0/lengths.jsonl",
+    "sha256": "2374b23554e917ea0a083596c12184a6018e6fe704dea68c35362563b4ff90f5"
+  },
+  "absent_from_length_index": [],
+  "additional_sources_for_review": [
+    {
+      "path": "autonomous_manifest.jsonl",
+      "role": "inventory_not_exposure",
+      "additional_trial_count": 7878
+    },
+    {
+      "path": "test_candidates_296324.jsonl",
+      "role": "inventory_not_exposure",
+      "additional_trial_count": 470
+    }
+  ],
+  "limitations": [
+    "Local documented artifacts only; remote-only historical exposure remains unaudited.",
+    "Mention or prepared request does not prove execution or human inspection; exclusions are conservative.",
+    "Remaining counts precede full-family tokenizer filtering and are not final campaign counts.",
+    "No dataset, target, split or model changed."
+  ]
+}

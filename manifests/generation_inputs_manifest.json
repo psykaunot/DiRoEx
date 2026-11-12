@@ -1,0 +1,137 @@
+{
+  "archive": "data/generation_inputs.tar.gz",
+  "sha256": "76a37c5722da044b0b0d4bd5de6a1cfb0978c61b7ab3c2f4be17a95393b0dc1f",
+  "source": "DiRoEx frozen evaluation inputs and training plans",
+  "files": [
+    {
+      "path": "tmp/eval_v3_20261019/injections.jsonl",
+      "bytes": 30106646,
+      "sha256": "37fa563d24d8c505532fa686b22bc535c3c07e705cedb5b00593762bf456090c"
+    },
+    {
+      "path": "tmp/eval_v3_20261019/injections_ablation.jsonl",
+      "bytes": 46094722,
+      "sha256": "2bed93d1535a2085830ad65ce8db25ce53bc75c73cb409648e57a34d730888d7"
+    },
+    {
+      "path": "tmp/eval_v3_20261019/injections_stale.jsonl",
+      "bytes": 5725925,
+      "sha256": "98322758c233b441d5f955b33c65d51c766b272a44787b479a715bc93271a9f0"
+    },
+    {
+      "path": "tmp/train_v3_20261017/plan.json",
+      "bytes": 12572646,
+      "sha256": "f5d27dee5485008252787df35715921a3b3ae3a365a9abc02a57deba6e34a739"
+    },
+    {
+      "path": "tmp/train_llama_20261027/plan.json",
+      "bytes": 2927741,
+      "sha256": "b581a6e3bf63084926b5a06be0f99a2ed1b2c25e209200121fc0698dfafb185b"
+    },
+    {
+      "path": "experiment_outputs/diroex_training/falcon05_r32_10k_llama2/report.json",
+      "bytes": 1858507,
+      "sha256": "13460fa1373b8bb804e73c0c36cc8e5f590259bbb749dccf1e8b361247e5695b"
+    },
+    {
+      "path": "experiment_outputs/diroex_training/falcon15_r32_10k_llama2/report.json",
+      "bytes": 1858240,
+      "sha256": "e316d4ffce88bc557e0ae617124ceb9ffdc94da80817e1ed3c92fab9911ac11b"
+    },
+    {
+      "path": "experiment_outputs/diroex_training/falcon15deep_r32_10k_llama2/report.json",
+      "bytes": 1859170,
+      "sha256": "06003011b5327e1000499f2a1539e9721828add594cbf42cd1f104c01dedd484"
+    },
+    {
+      "path": "experiment_outputs/diroex_training/falcon3_r32_10k_llama2/report.json",
+      "bytes": 1859639,
+      "sha256": "4e1954ac89996dabd3d1806d796a2bc14048c007a945b60151c78cc89e8ae2eb"
+    },
+    {
+      "path": "experiment_outputs/diroex_training/llama1_r32_10k_llama2/report.json",
+      "bytes": 1857103,
+      "sha256": "86ad560e2565602980eebd90e80d7cc40053d2de6c757fe44e1b818aa7505baa"
+    },
+    {
+      "path": "experiment_outputs/diroex_training/llama3_r32_10k_llama2/report.json",
+      "bytes": 1856956,
+      "sha256": "72052ee6b2a6ea4b11fadea8f0b7d44d7766a71165233a95ff5c55da4e927ab4"
+    },
+    {
+      "path": "experiment_outputs/diroex_training/qwen06_r32_10k_llama2/report.json",
+      "bytes": 1856553,
+      "sha256": "2685fba1f97c4bbbf81b37091ed3133c00f692132c84298516fd0bc551247983"
+    },
+    {
+      "path": "experiment_outputs/diroex_training/qwen17_r32_10k_llama2/report.json",
+      "bytes": 1856556,
+      "sha256": "1e5cf7dd43a732dac03f5ae4c67912dfe5d50c77391e02527da2ccf1245e59f2"
+    },
+    {
+      "path": "experiment_outputs/diroex_training/qwen4_r32_10k_llama2/report.json",
+      "bytes": 1857793,
+      "sha256": "f7fb614c5a5a222836a92c0252110d4e152de66cc763c879a7b47221d696e1cd"
+    }
+  ],
+  "compact_truth_records_match_full_prompts": true,
+  "training_versions": {
+    "falcon05_r32_10k_llama2": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "trl": "0.24.0",
+      "peft": "0.18.1"
+    },
+    "falcon15_r32_10k_llama2": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "trl": "0.24.0",
+      "peft": "0.18.1"
+    },
+    "falcon15deep_r32_10k_llama2": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "trl": "0.24.0",
+      "peft": "0.18.1"
+    },
+    "falcon3_r32_10k_llama2": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "trl": "0.24.0",
+      "peft": "0.18.1"
+    },
+    "llama1_r32_10k_llama2": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "trl": "0.24.0",
+      "peft": "0.18.1"
+    },
+    "llama3_r32_10k_llama2": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "trl": "0.24.0",
+      "peft": "0.18.1"
+    },
+    "qwen06_r32_10k_llama2": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "trl": "0.24.0",
+      "peft": "0.18.1"
+    },
+    "qwen17_r32_10k_llama2": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "trl": "0.24.0",
+      "peft": "0.18.1"
+    },
+    "qwen4_r32_10k_llama2": {
+      "torch": "2.10.0+cu128",
+      "transformers": "4.57.6",
+      "trl": "0.24.0",
+      "peft": "0.18.1"
+    }
+  },
+  "path_normalization": "Training plans use relative dataset/target paths. prepare --dataset binds the dataset path on the reproducing machine. Row selections and message hashes are unchanged.",
+  "namespace_normalization": "Archive folder names and plan/report path metadata use DiRoEx. Prompt messages, row selections, scores and historical source hashes are unchanged.",
+  "metadata_sanitization": "Absolute best_checkpoint paths reduced to experiment/checkpoint identifiers. All other JSON values are preserved."
+}

@@ -1,0 +1,659 @@
+{
+  "source_site": "llama",
+  "status": "complete",
+  "archives": [
+    {
+      "archive": "llama_training.tar.gz",
+      "bytes": 234407860,
+      "sha256": "82aa3eb5dd0ffe764a6cc9428dbb7657db1b3c84863ecd5eb290e92b9a989070",
+      "files": [
+        {
+          "path": "dataset_llama_1692961/dataset_summary.json",
+          "bytes": 567,
+          "sha256": "760e5fdcc9ce893f5ef0ecf23b867b38ec66ed3dd192485b91d195c7930a0135"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/dataset_dict.json",
+          "bytes": 37,
+          "sha256": "772d3be3a745e517ad9506648a635fc00ab2de5d8a1a28f198ff3e8520f63380"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/eval/data-00000-of-00001.arrow",
+          "bytes": 138001688,
+          "sha256": "3468015d188d6a5bd55d6870d7bf4d32f8cb3caa667d38fe1ab0bd01982eedd8"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/eval/dataset_info.json",
+          "bytes": 1208,
+          "sha256": "c0af6dcbb82d561e1e7b6e6cf36df1bc83321b4e908f12419bae2785203131ca"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/eval/state.json",
+          "bytes": 247,
+          "sha256": "97602654a152a44d60df76c09ace8b8c5546414070dfd6ac5ffd54ed1d59c2f8"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/test/data-00000-of-00001.arrow",
+          "bytes": 125897888,
+          "sha256": "a05170e9808c9ffedfa06a7ea2f8d89acabb1618bcdddd5b85e64d5a3dcdb987"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/test/dataset_info.json",
+          "bytes": 1208,
+          "sha256": "c0af6dcbb82d561e1e7b6e6cf36df1bc83321b4e908f12419bae2785203131ca"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/test/state.json",
+          "bytes": 247,
+          "sha256": "ca1bc5433bd667500e4af6a0f7d6c83f2e5550b9c4854305fc440ba52988ce4d"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/train/data-00000-of-00005.arrow",
+          "bytes": 425995520,
+          "sha256": "8c0f971e12f26e9fb4150542114673f6f7070a28acb9664e2952f6348f8d7b1a"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/train/data-00001-of-00005.arrow",
+          "bytes": 426738152,
+          "sha256": "c2389e799e32448f30f0b52edaa5552eb7279c601e9939fe6c08aadf11e72607"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/train/data-00002-of-00005.arrow",
+          "bytes": 428494536,
+          "sha256": "f639c58314a7ac0b54ae933382777f84d7dfeb899c8c7edbad33268304bdd054"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/train/data-00003-of-00005.arrow",
+          "bytes": 422224760,
+          "sha256": "a66287dba5351098f55274c9007ac047ff4cedf62cf1625fecf36da1bef1fa5e"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/train/data-00004-of-00005.arrow",
+          "bytes": 422819120,
+          "sha256": "ef03a1af21889be7b96416da97341915c199473ad498d85f5d303f7d82a56aac"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/train/dataset_info.json",
+          "bytes": 1208,
+          "sha256": "c0af6dcbb82d561e1e7b6e6cf36df1bc83321b4e908f12419bae2785203131ca"
+        },
+        {
+          "path": "dataset_llama_1692961/explainet_sft/train/state.json",
+          "bytes": 483,
+          "sha256": "7be42cfe7370012f69231cbcc2dc036543461284caf55146b69510e974849340"
+        }
+      ]
+    },
+    {
+      "archive": "llama_targets.tar.gz",
+      "bytes": 1366573,
+      "sha256": "44930ed678c665954fdf0d4a2fb5828b80ac19a1a4e43fe4ff01f660472fe904",
+      "files": [
+        {
+          "path": "teacher_targets_llama/check_report.json",
+          "bytes": 278,
+          "sha256": "44bdfc4102be1d24f3744a615e84f590b82fb756213bbf9bbeba4059bd1d1c89"
+        },
+        {
+          "path": "teacher_targets_llama/contract.json",
+          "bytes": 325,
+          "sha256": "4f57e346b163acc9ac3d77245d593e2d0df0aa825765dd85ff66c0e2c4a0e5d7"
+        },
+        {
+          "path": "teacher_targets_llama/shard_00_of_04.jsonl",
+          "bytes": 1933977,
+          "sha256": "745d162ae8c323d191e4c05b79bd1fa1298b2a1eabc64bc1bd303bac625f57f4"
+        },
+        {
+          "path": "teacher_targets_llama/shard_01_of_04.jsonl",
+          "bytes": 1973409,
+          "sha256": "d192eb55792f3fc4ec2b915056803f3f13d26d4ad5f7ea4c6b85dcbfc6213aad"
+        },
+        {
+          "path": "teacher_targets_llama/shard_02_of_04.jsonl",
+          "bytes": 1955429,
+          "sha256": "fc1b34d48e03ebb326e1a77d27de097169c33c8c0c8c9f3d17a135ff66fcd68f"
+        },
+        {
+          "path": "teacher_targets_llama/shard_03_of_04.jsonl",
+          "bytes": 1995763,
+          "sha256": "ec804cb1014c2b638060f41e37f615fe2e73bcc39396a97e4a4ebd6cf567a075"
+        },
+        {
+          "path": "teacher_targets_llama_extend/contract.json",
+          "bytes": 323,
+          "sha256": "d4f2e268762720d71778d28a205c5db1404d9ceefb64035755148b5865e1df07"
+        },
+        {
+          "path": "teacher_targets_llama_extend/shard_00_of_01.jsonl",
+          "bytes": 153061,
+          "sha256": "407600dd8120fc114dd701392e8e21eb76452c7ba78a2fe23d02fd7b91a5b5ca"
+        },
+        {
+          "path": "teacher_targets_llama_resample/resample.jsonl",
+          "bytes": 448336,
+          "sha256": "ad657840839f003d4d7aec0dba45d1349902a3e7d17d3f70c390dfc2ca3cc18d"
+        },
+        {
+          "path": "teacher_targets_llama_resample/resample_report.json",
+          "bytes": 440,
+          "sha256": "38da31b83d2bf0f243b4671c1bd3cf29bb51e9ea5426fe44137bda45a346507a"
+        }
+      ]
+    },
+    {
+      "archive": "llama_adapter_qwen06.tar.gz",
+      "bytes": 79184107,
+      "sha256": "65ced45c8912c010758c3640272c0370ed58903e04b986c20e15ebe0de0f5a6a",
+      "files": [
+        {
+          "path": "qwen06_r32_10k_llama2/final/README.md",
+          "bytes": 5196,
+          "sha256": "947483367860eed932c7b76f42494f7beaace3388853bc388a06681bef7e3ee0"
+        },
+        {
+          "path": "qwen06_r32_10k_llama2/final/adapter_config.json",
+          "bytes": 1085,
+          "sha256": "6bf1563cfd8913630d478a5429695486ee5296eb8af11de63ef1f02a4c502bc1"
+        },
+        {
+          "path": "qwen06_r32_10k_llama2/final/adapter_model.safetensors",
+          "bytes": 80792456,
+          "sha256": "57278aca467259bc91a68056b431675358e77f97880a897a781ef8c46b62a928"
+        },
+        {
+          "path": "qwen06_r32_10k_llama2/final/added_tokens.json",
+          "bytes": 707,
+          "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+        },
+        {
+          "path": "qwen06_r32_10k_llama2/final/chat_template.jinja",
+          "bytes": 4168,
+          "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8"
+        },
+        {
+          "path": "qwen06_r32_10k_llama2/final/merges.txt",
+          "bytes": 1671853,
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        },
+        {
+          "path": "qwen06_r32_10k_llama2/final/special_tokens_map.json",
+          "bytes": 499,
+          "sha256": "b82ed33617eedfa71a8e8dda13de1bb8a5443fdf9910cc23e47a6a1585b8a951"
+        },
+        {
+          "path": "qwen06_r32_10k_llama2/final/tokenizer.json",
+          "bytes": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        {
+          "path": "qwen06_r32_10k_llama2/final/tokenizer_config.json",
+          "bytes": 5404,
+          "sha256": "443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0"
+        },
+        {
+          "path": "qwen06_r32_10k_llama2/final/training_args.bin",
+          "bytes": 5920,
+          "sha256": "0e893882e1b572638211a9d0c447628fc813c61f0bbf080efb19fd07f88ac838"
+        },
+        {
+          "path": "qwen06_r32_10k_llama2/final/vocab.json",
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        {
+          "path": "qwen06_r32_10k_llama2/report.json",
+          "bytes": 1856609,
+          "sha256": "23a383e87a1e5cad043674bde2d036066a770a7a680ce6a06f32d5e9a9e87e14"
+        }
+      ]
+    },
+    {
+      "archive": "llama_adapter_qwen17.tar.gz",
+      "bytes": 133588323,
+      "sha256": "f8d68f107a9a6eaaa2729e8f784cce0ae781a515541def0dc24b75bb0f0de954",
+      "files": [
+        {
+          "path": "qwen17_r32_10k_llama2/final/README.md",
+          "bytes": 5196,
+          "sha256": "c6dd09d3543023c3021e35ef9d5d24e882707dbde6afc7df7375569e8dea79b9"
+        },
+        {
+          "path": "qwen17_r32_10k_llama2/final/adapter_config.json",
+          "bytes": 1085,
+          "sha256": "c70f6cd57d61806d45cd01a56df3cbd2beb8f7052d5f64ca9c79a4169a74e8ed"
+        },
+        {
+          "path": "qwen17_r32_10k_llama2/final/adapter_model.safetensors",
+          "bytes": 139512976,
+          "sha256": "7c7b9abde001557782716bac73b87b0337aedec317e653542c3875637c1cbc79"
+        },
+        {
+          "path": "qwen17_r32_10k_llama2/final/added_tokens.json",
+          "bytes": 707,
+          "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+        },
+        {
+          "path": "qwen17_r32_10k_llama2/final/chat_template.jinja",
+          "bytes": 4168,
+          "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8"
+        },
+        {
+          "path": "qwen17_r32_10k_llama2/final/merges.txt",
+          "bytes": 1671853,
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        },
+        {
+          "path": "qwen17_r32_10k_llama2/final/special_tokens_map.json",
+          "bytes": 499,
+          "sha256": "b82ed33617eedfa71a8e8dda13de1bb8a5443fdf9910cc23e47a6a1585b8a951"
+        },
+        {
+          "path": "qwen17_r32_10k_llama2/final/tokenizer.json",
+          "bytes": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        {
+          "path": "qwen17_r32_10k_llama2/final/tokenizer_config.json",
+          "bytes": 5404,
+          "sha256": "443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0"
+        },
+        {
+          "path": "qwen17_r32_10k_llama2/final/training_args.bin",
+          "bytes": 5920,
+          "sha256": "713162f54cce8dc0668e9cb7b72475b079f9f408e16bc48d441167e6976f8710"
+        },
+        {
+          "path": "qwen17_r32_10k_llama2/final/vocab.json",
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        {
+          "path": "qwen17_r32_10k_llama2/report.json",
+          "bytes": 1856612,
+          "sha256": "143e45e24743c47e27397d49e2c11ea606348300e38708f4e23ba4b5d140a0aa"
+        }
+      ]
+    },
+    {
+      "archive": "llama_adapter_qwen4.tar.gz",
+      "bytes": 249237599,
+      "sha256": "e86d892876d5bbf8d48af995c7984c923b7ba09d1e2da80399ac6c15e1432777",
+      "files": [
+        {
+          "path": "qwen4_r32_10k_llama2/final/README.md",
+          "bytes": 5192,
+          "sha256": "fb0d455f515fa90dfbf0959fc39511ede6a130dcb965c9c8bc458b02b4ba4278"
+        },
+        {
+          "path": "qwen4_r32_10k_llama2/final/adapter_config.json",
+          "bytes": 1083,
+          "sha256": "191ba4d7d1d10f53495097eefb26ad36f06ea3ac4817167803fe67720f7d7e29"
+        },
+        {
+          "path": "qwen4_r32_10k_llama2/final/adapter_model.safetensors",
+          "bytes": 264308896,
+          "sha256": "86fa82db8131ac844c013a685c0df2628397c6912644e2fe863714fc84a597e0"
+        },
+        {
+          "path": "qwen4_r32_10k_llama2/final/added_tokens.json",
+          "bytes": 707,
+          "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+        },
+        {
+          "path": "qwen4_r32_10k_llama2/final/chat_template.jinja",
+          "bytes": 4168,
+          "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8"
+        },
+        {
+          "path": "qwen4_r32_10k_llama2/final/merges.txt",
+          "bytes": 1671853,
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        },
+        {
+          "path": "qwen4_r32_10k_llama2/final/special_tokens_map.json",
+          "bytes": 499,
+          "sha256": "b82ed33617eedfa71a8e8dda13de1bb8a5443fdf9910cc23e47a6a1585b8a951"
+        },
+        {
+          "path": "qwen4_r32_10k_llama2/final/tokenizer.json",
+          "bytes": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        },
+        {
+          "path": "qwen4_r32_10k_llama2/final/tokenizer_config.json",
+          "bytes": 5404,
+          "sha256": "443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0"
+        },
+        {
+          "path": "qwen4_r32_10k_llama2/final/training_args.bin",
+          "bytes": 5918,
+          "sha256": "94b0d3852d3e0d59e7ad7e62badaf22980640a8f02236f569efd801936127048"
+        },
+        {
+          "path": "qwen4_r32_10k_llama2/final/vocab.json",
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        {
+          "path": "qwen4_r32_10k_llama2/report.json",
+          "bytes": 1857848,
+          "sha256": "c2e3925730236a3c40bed003702e0ccbb5710abe1e9b44b700cd114f3c60c449"
+        }
+      ]
+    },
+    {
+      "archive": "llama_adapter_falcon05.tar.gz",
+      "bytes": 81877427,
+      "sha256": "3cdf4143bfe1a9e99e66baf43d3478d49d82e3543de01fcbd96952311913bb73",
+      "files": [
+        {
+          "path": "falcon05_r32_10k_llama2/final/README.md",
+          "bytes": 5226,
+          "sha256": "da57f5351dcc34037077fb7f04154099cefb08ed5defe2a83c310d6255a2749d"
+        },
+        {
+          "path": "falcon05_r32_10k_llama2/final/adapter_config.json",
+          "bytes": 1115,
+          "sha256": "2dd77b034a9d6a836ce4b9010af7b68c2b4231ff2f3605d72f499b8458b12412"
+        },
+        {
+          "path": "falcon05_r32_10k_llama2/final/adapter_model.safetensors",
+          "bytes": 87482832,
+          "sha256": "9f96ba1004836bbfe60163d7d8d84ac9b0812008f4bc11910fb364042a270343"
+        },
+        {
+          "path": "falcon05_r32_10k_llama2/final/chat_template.jinja",
+          "bytes": 1151,
+          "sha256": "b4bb2b3167994b1bfae42fb74d7166f94340bbea2d9dba3f2591e3261adcfb4e"
+        },
+        {
+          "path": "falcon05_r32_10k_llama2/final/special_tokens_map.json",
+          "bytes": 7579,
+          "sha256": "f34239faf315ab91a8838cef15b28684254c19bcfc874793421861fccc19b695"
+        },
+        {
+          "path": "falcon05_r32_10k_llama2/final/tokenizer.json",
+          "bytes": 2351147,
+          "sha256": "b9786a959d1ea75ae49f9faf6e8f5fd0b1d73b1ef64d35837eead54316e5f886"
+        },
+        {
+          "path": "falcon05_r32_10k_llama2/final/tokenizer_config.json",
+          "bytes": 99921,
+          "sha256": "c4482aae445c1c923d7104c734141e2aa67ba4d7e7dc1d3ae66a26ab0c1ff978"
+        },
+        {
+          "path": "falcon05_r32_10k_llama2/final/training_args.bin",
+          "bytes": 5924,
+          "sha256": "962b734c2cac0ce00021d24ad109da3ce68f61e145931d3c0689c3508d50c700"
+        },
+        {
+          "path": "falcon05_r32_10k_llama2/report.json",
+          "bytes": 1858565,
+          "sha256": "116d98d79271c22cf57286945329e34620bf2d6a2ed96e89ca84ed5415da2d32"
+        }
+      ]
+    },
+    {
+      "archive": "llama_adapter_falcon15.tar.gz",
+      "bytes": 113792950,
+      "sha256": "6e53ec23ca4fad93945421e4f2513ee72a66f2780f25b9db11773e3f3843e5e0",
+      "files": [
+        {
+          "path": "falcon15_r32_10k_llama2/final/README.md",
+          "bytes": 5226,
+          "sha256": "467574d605b2c36f919617074be61cad35b8c8a621a21a282a646ddb8522d6eb"
+        },
+        {
+          "path": "falcon15_r32_10k_llama2/final/adapter_config.json",
+          "bytes": 1115,
+          "sha256": "74b8d7541278760ba49933266985554c065043c98bdb9c455d5bd1d719ed3b7a"
+        },
+        {
+          "path": "falcon15_r32_10k_llama2/final/adapter_model.safetensors",
+          "bytes": 121310352,
+          "sha256": "6dbec016920f5a0a5916715a30ca67149f913676342b2c944db75f536efaaed5"
+        },
+        {
+          "path": "falcon15_r32_10k_llama2/final/chat_template.jinja",
+          "bytes": 1151,
+          "sha256": "b4bb2b3167994b1bfae42fb74d7166f94340bbea2d9dba3f2591e3261adcfb4e"
+        },
+        {
+          "path": "falcon15_r32_10k_llama2/final/special_tokens_map.json",
+          "bytes": 7579,
+          "sha256": "f34239faf315ab91a8838cef15b28684254c19bcfc874793421861fccc19b695"
+        },
+        {
+          "path": "falcon15_r32_10k_llama2/final/tokenizer.json",
+          "bytes": 5062983,
+          "sha256": "b641f1db7e5e759ddf0b633366a8cc2d318f00d1471176a5ea0bb9449c583029"
+        },
+        {
+          "path": "falcon15_r32_10k_llama2/final/tokenizer_config.json",
+          "bytes": 99921,
+          "sha256": "a828be9ebb40c514c1310b1a822e63d673e6e56891f45cd1c849c9ff8d4a1578"
+        },
+        {
+          "path": "falcon15_r32_10k_llama2/final/training_args.bin",
+          "bytes": 5924,
+          "sha256": "7a1e9fd74e2fdfe032d4428c1413f920fc569c884f609884661bca57c9eb9151"
+        },
+        {
+          "path": "falcon15_r32_10k_llama2/report.json",
+          "bytes": 1858298,
+          "sha256": "0dea5262570e9adfb07e5a0edc4bf1ec0ebdec1ce7e7efb93fdd1b712c4352ce"
+        }
+      ]
+    },
+    {
+      "archive": "llama_adapter_falcon15deep.tar.gz",
+      "bytes": 198087356,
+      "sha256": "16787e1307855c903abd69796f0e2741e4183309ecb9487c47635ef85eed5ecb",
+      "files": [
+        {
+          "path": "falcon15deep_r32_10k_llama2/final/README.md",
+          "bytes": 5236,
+          "sha256": "1e13679cf1a242693bacc1bd049c7b68c731b5d5aced9bbf6ed8a8d9abeb2efc"
+        },
+        {
+          "path": "falcon15deep_r32_10k_llama2/final/adapter_config.json",
+          "bytes": 1120,
+          "sha256": "82883d8d7b66ae1d562ace9da7391ffd326d031ed7c513244433e554cfc2c481"
+        },
+        {
+          "path": "falcon15deep_r32_10k_llama2/final/adapter_model.safetensors",
+          "bytes": 212291080,
+          "sha256": "e7f6616393ed02c338ed2da269eea4bc795732a29c87b84a235d6560b5aade1d"
+        },
+        {
+          "path": "falcon15deep_r32_10k_llama2/final/chat_template.jinja",
+          "bytes": 1151,
+          "sha256": "b4bb2b3167994b1bfae42fb74d7166f94340bbea2d9dba3f2591e3261adcfb4e"
+        },
+        {
+          "path": "falcon15deep_r32_10k_llama2/final/special_tokens_map.json",
+          "bytes": 7579,
+          "sha256": "f34239faf315ab91a8838cef15b28684254c19bcfc874793421861fccc19b695"
+        },
+        {
+          "path": "falcon15deep_r32_10k_llama2/final/tokenizer.json",
+          "bytes": 5062983,
+          "sha256": "b641f1db7e5e759ddf0b633366a8cc2d318f00d1471176a5ea0bb9449c583029"
+        },
+        {
+          "path": "falcon15deep_r32_10k_llama2/final/tokenizer_config.json",
+          "bytes": 99921,
+          "sha256": "a828be9ebb40c514c1310b1a822e63d673e6e56891f45cd1c849c9ff8d4a1578"
+        },
+        {
+          "path": "falcon15deep_r32_10k_llama2/final/training_args.bin",
+          "bytes": 5932,
+          "sha256": "d5235fd7ad7c80bb71b4477aa0d835667bd01c2f2126d7e6654e6bb210fd828f"
+        },
+        {
+          "path": "falcon15deep_r32_10k_llama2/report.json",
+          "bytes": 1859232,
+          "sha256": "408734686370508a9cf5ef6fd2ae94108a73cab1851297d3a28e5533ffa05261"
+        }
+      ]
+    },
+    {
+      "archive": "llama_adapter_falcon3.tar.gz",
+      "bytes": 193941132,
+      "sha256": "a9ed7c6a512147ca9ccd35aa4b498de0f83cde88805337aa80f0f42cf4520943",
+      "files": [
+        {
+          "path": "falcon3_r32_10k_llama2/final/README.md",
+          "bytes": 5222,
+          "sha256": "94d9ed82e4f7ed0045b986dfd02ed5fc17321504b174ab7209ba4dc0b0f92f9b"
+        },
+        {
+          "path": "falcon3_r32_10k_llama2/final/adapter_config.json",
+          "bytes": 1113,
+          "sha256": "5addc889a96a4a5c13d32d2a9ff53507e2056a2d6c5affcda33fcb803397c034"
+        },
+        {
+          "path": "falcon3_r32_10k_llama2/final/adapter_model.safetensors",
+          "bytes": 207819368,
+          "sha256": "bc0640c7ed93559861ef4ca7b058e3dcf64d57b3fffba8a646a62649f01aa5eb"
+        },
+        {
+          "path": "falcon3_r32_10k_llama2/final/chat_template.jinja",
+          "bytes": 1151,
+          "sha256": "b4bb2b3167994b1bfae42fb74d7166f94340bbea2d9dba3f2591e3261adcfb4e"
+        },
+        {
+          "path": "falcon3_r32_10k_llama2/final/special_tokens_map.json",
+          "bytes": 7579,
+          "sha256": "f34239faf315ab91a8838cef15b28684254c19bcfc874793421861fccc19b695"
+        },
+        {
+          "path": "falcon3_r32_10k_llama2/final/tokenizer.json",
+          "bytes": 5062983,
+          "sha256": "b641f1db7e5e759ddf0b633366a8cc2d318f00d1471176a5ea0bb9449c583029"
+        },
+        {
+          "path": "falcon3_r32_10k_llama2/final/tokenizer_config.json",
+          "bytes": 99921,
+          "sha256": "a828be9ebb40c514c1310b1a822e63d673e6e56891f45cd1c849c9ff8d4a1578"
+        },
+        {
+          "path": "falcon3_r32_10k_llama2/final/training_args.bin",
+          "bytes": 5922,
+          "sha256": "6bea1b6aa2e4127f0b2481e6ae354fc4c1d05097367686667d2e640b580e33d9"
+        },
+        {
+          "path": "falcon3_r32_10k_llama2/report.json",
+          "bytes": 1859696,
+          "sha256": "33ac71dfb523ab959b7ab6140b36e6d75439fb69369f0e8508528169f223a2a6"
+        }
+      ]
+    },
+    {
+      "archive": "llama_adapter_llama1.tar.gz",
+      "bytes": 86575675,
+      "sha256": "64df3aa38bf42b046168fe87f32b45e63314211500abd2b8a75cdbc8e524eed8",
+      "files": [
+        {
+          "path": "llama1_r32_10k_llama2/final/README.md",
+          "bytes": 5230,
+          "sha256": "5682abcca90359c747439d546f9244ff11d9423b97731e7233919b32a2685cdf"
+        },
+        {
+          "path": "llama1_r32_10k_llama2/final/adapter_config.json",
+          "bytes": 1102,
+          "sha256": "7de1f60301b6182b2bb66754151a0871225b04ed7c7d32018e110e5cc98bb960"
+        },
+        {
+          "path": "llama1_r32_10k_llama2/final/adapter_model.safetensors",
+          "bytes": 90207248,
+          "sha256": "ce35aa1aa5ebc5322f2cb29da5183a26597f75bcc8eacd272e14ca8cfc2ecb55"
+        },
+        {
+          "path": "llama1_r32_10k_llama2/final/chat_template.jinja",
+          "bytes": 3827,
+          "sha256": "5816fce10444e03c2e9ee1ef8a4a1ea61ae7e69e438613f3b17b69d0426223a4"
+        },
+        {
+          "path": "llama1_r32_10k_llama2/final/special_tokens_map.json",
+          "bytes": 325,
+          "sha256": "1b1835caa5b4d70acaa210fa222b0036f1882f9525c4660fd4810fb3e1e40ff8"
+        },
+        {
+          "path": "llama1_r32_10k_llama2/final/tokenizer.json",
+          "bytes": 17209920,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
+        },
+        {
+          "path": "llama1_r32_10k_llama2/final/tokenizer_config.json",
+          "bytes": 50554,
+          "sha256": "a6c116761af9f371c68fd4a2da6e3cf6b3a4b41148f38eca4047aecfccdb6403"
+        },
+        {
+          "path": "llama1_r32_10k_llama2/final/training_args.bin",
+          "bytes": 5920,
+          "sha256": "9e5f57bba3491d2ec2b379c24050b88cd9ad896e7aeda083318b82d44103b704"
+        },
+        {
+          "path": "llama1_r32_10k_llama2/report.json",
+          "bytes": 1857159,
+          "sha256": "3eb5484ed93bbd3d1905d241c2c7d82c61989416db567f72c4915b6053842b79"
+        }
+      ]
+    },
+    {
+      "archive": "llama_adapter_llama3.tar.gz",
+      "bytes": 183252429,
+      "sha256": "0cfd0ec7ec1e02578be5d1b2dff022ccac00dcbbc1c3b85fcab266b0067cddd4",
+      "files": [
+        {
+          "path": "llama3_r32_10k_llama2/final/README.md",
+          "bytes": 5230,
+          "sha256": "4487accdddde0f98b1a50ea60dab1e33756e99b39a05def607f495495589ebff"
+        },
+        {
+          "path": "llama3_r32_10k_llama2/final/adapter_config.json",
+          "bytes": 1102,
+          "sha256": "32a133ab2b7e5fc0955563df975e2413a09fc6a3756c9996795f01e2c36ab1d8"
+        },
+        {
+          "path": "llama3_r32_10k_llama2/final/adapter_model.safetensors",
+          "bytes": 194563400,
+          "sha256": "f056ea88478baed24c2f35c5aa44d7d2f153399254d9046c941d306233a1a5b3"
+        },
+        {
+          "path": "llama3_r32_10k_llama2/final/chat_template.jinja",
+          "bytes": 3827,
+          "sha256": "5816fce10444e03c2e9ee1ef8a4a1ea61ae7e69e438613f3b17b69d0426223a4"
+        },
+        {
+          "path": "llama3_r32_10k_llama2/final/special_tokens_map.json",
+          "bytes": 325,
+          "sha256": "1b1835caa5b4d70acaa210fa222b0036f1882f9525c4660fd4810fb3e1e40ff8"
+        },
+        {
+          "path": "llama3_r32_10k_llama2/final/tokenizer.json",
+          "bytes": 17209920,
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
+        },
+        {
+          "path": "llama3_r32_10k_llama2/final/tokenizer_config.json",
+          "bytes": 50554,
+          "sha256": "a6c116761af9f371c68fd4a2da6e3cf6b3a4b41148f38eca4047aecfccdb6403"
+        },
+        {
+          "path": "llama3_r32_10k_llama2/final/training_args.bin",
+          "bytes": 5920,
+          "sha256": "3a125d69b7a26bcc145d39b22aabad6115720091539b75c470b634b38e3ab046"
+        },
+        {
+          "path": "llama3_r32_10k_llama2/report.json",
+          "bytes": 1857012,
+          "sha256": "eeac7e86ef59ef0b97ab188fc8d146b01ff99a5c8099f352962a741ff081e36a"
+        }
+      ]
+    }
+  ],
+  "metadata_sanitized": true
+}
