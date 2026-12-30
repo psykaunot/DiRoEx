@@ -1,0 +1,62 @@
+{
+  "archive": "data/control_answers.tar.gz",
+  "files": [
+    {
+      "path": "controls_extra/bf16.json",
+      "bytes": 1284757,
+      "sha256": "db50ff6510cbebcdac181bd456c48a70f6580b935012b90793830f177137a96e"
+    },
+    {
+      "path": "controls_extra/checkpoints.json",
+      "bytes": 863462,
+      "sha256": "fbd774c8e9ec88c54a17b89412d60167237bed8b9876d3f81f48a2f0473547bc"
+    },
+    {
+      "path": "controls_extra/continuations.json",
+      "bytes": 1288128,
+      "sha256": "f90c60a5577207aadf56aff86e83d7e27a975ba7899a53b29add2c385d60366f"
+    },
+    {
+      "path": "controls_extra/messages.json",
+      "bytes": 477614,
+      "sha256": "43fad7723ed0c8cb904cc182b43c45a9062056ed33686006ee3144ebc65d1d12"
+    },
+    {
+      "path": "controls_extra/pilot.json",
+      "bytes": 50508,
+      "sha256": "96bc892e27cf5f28f2b71e38435f54ab643b97b76cb1fd3e93b3c4c8887b7eae"
+    },
+    {
+      "path": "controls_extra/population.json",
+      "bytes": 2826258,
+      "sha256": "d9b96840cd0fff20afc46c507de7f21f6d9b358dfd6f10508e72cf85fa37748e"
+    },
+    {
+      "path": "controls_extra/ranks.json",
+      "bytes": 729,
+      "sha256": "5f6a5fc2bb77aba71f94de3a41287832df7046f252ff652c13975a1cb28bb68b"
+    },
+    {
+      "path": "controls_extra/step_mentions.json",
+      "bytes": 11819,
+      "sha256": "4afd4b2f964f0b3cce580ff810ae78dffc26294e90a1181e4d6de28ba82aa2a2"
+    },
+    {
+      "path": "controls_extra/teacher.json",
+      "bytes": 1844829,
+      "sha256": "fea9239df090c41576d415bb114b81934f1b6c2181ada22cd14021b664b2ac11"
+    },
+    {
+      "path": "controls_extra/training.json",
+      "bytes": 620573,
+      "sha256": "f51a6407882d809bce1c735a96051368de854ec21ad2abc614a37e5be6ea72bf"
+    }
+  ],
+  "sources": {
+    "seeds_manifest.json": "76401c69ae3737fa86e2fa47c3159a80552db192c5d7e61561d2f430a2aeff24",
+    "generation_inputs_manifest.json": "e10053c87241f0cbaa3f95b46cc56cf9114b7340652c230affc291ac7b11792a",
+    "replay_manifest.json": "df9a6f86a17bb15b489587c747222a00661f8fa0e516cccb7b719665b1be6edb"
+  },
+  "sha256": "a8dfc50614da5585c6b41a65511c17298d4176dd46dfd74d3064e7556a83a2d6",
+  "reference_sha256": "da6610c6889c0ca2caf98e8cbe406cfea84dfc30df20cf1c64077f4d77cf63e2"
+}

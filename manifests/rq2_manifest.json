@@ -1,0 +1,67 @@
+{
+  "archive": "data/base_answers.tar.gz",
+  "files": [
+    {
+      "path": "base/ablation/qwen06/answers.jsonl",
+      "bytes": 245239,
+      "sha256": "f552cecdebc68369c50df621e0cd7437f1741d7f70a07cd71829ccf62b86351d",
+      "source_sha256": "de5fd2bc0f85e9f167709760bb5e7c4aaf09d5654f5b844ec9513984a699bb8b"
+    },
+    {
+      "path": "base/ablation/qwen17/answers.jsonl",
+      "bytes": 170482,
+      "sha256": "ba625282bde2bca65b8667369ece853dcaeac93298489e1818465d2a02c816c1",
+      "source_sha256": "8ef1d4ed4c397a316e53c8b65725e3978e4d6567796b1a303322591263238f1f"
+    },
+    {
+      "path": "base/ablation/qwen4/answers.jsonl",
+      "bytes": 142798,
+      "sha256": "07f6e42366f6ac0ea3b3e5e065b6c80b5095be653c4ad2a16e130c2594a39daa",
+      "source_sha256": "402bbe1ad1a58de7e48900bbc7978cbfc75c35138017fa80b3bde3f19b178daa"
+    },
+    {
+      "path": "base/ablation/falcon05/answers.jsonl",
+      "bytes": 654278,
+      "sha256": "4ce7f849be23c5ca7d6e7363bc1213d5a3b6f7b809a60e3c8cb6cd45d49e2d3a",
+      "source_sha256": "696d8af9adb8a05eb8dd04cc77cae735f243c1237f67a3e9dff89df833580d9d"
+    },
+    {
+      "path": "base/ablation/falcon15/answers.jsonl",
+      "bytes": 307552,
+      "sha256": "313bb24aad89c14fbf4e6ccb04f7cf082671160c5822e36b345b733f45406411",
+      "source_sha256": "6bd882081fa62fc66125c104579f8fee786afe851ae1b6007ff3090e040f3874"
+    },
+    {
+      "path": "base/ablation/falcon15deep/answers.jsonl",
+      "bytes": 296991,
+      "sha256": "ce5fb69e543061d02fbdb4e3e883a9acbe66ad451bb42ba7b583309b3ead1797",
+      "source_sha256": "2e36e18280ba8e00062f29a0d84ec21193e23925c0a9c43c1ecdc7c66007bbfe"
+    },
+    {
+      "path": "base/ablation/falcon3/answers.jsonl",
+      "bytes": 361477,
+      "sha256": "cbd2f6290c009279e9bbabfcb8c5d5f9ab49e14b4fbd17da22935377ca4d1326",
+      "source_sha256": "5097cc865416b904aecc579645e2f57ba15bf9493815cac85274ea83bd3245dc"
+    },
+    {
+      "path": "base/ablation/llama1/answers.jsonl",
+      "bytes": 209492,
+      "sha256": "a58a25dafc31d8e8ebf128ac9d1abdd181c5ba3671b4f67c98664e4eeda24e1c",
+      "source_sha256": "57824c18a9edfbb4e0ef7651d4220571da91d86b573c11004b4ec4d6a6ecb71e"
+    },
+    {
+      "path": "base/ablation/llama3/answers.jsonl",
+      "bytes": 80626,
+      "sha256": "10570a3d5e2e3672952569ce3c38b903c5f58d64e6a42bc489a055086d5c5a42",
+      "source_sha256": "67dde6937b44b7543c0c9466e0fbe0065b03634cd5ecbc06d440d4cb6ee02caf"
+    }
+  ],
+  "references": {
+    "rq2_pairs.csv": "1aa05f85312c8799e693d18ba804ec3dab32008c3915f60daefb68545a31e7ea",
+    "s11_nf4_42.csv": "92c296c72c013c8e1ccff382694549cd7b15f8e83a5f9ce34e612ee00150dcff",
+    "mcnemar_nf4_42.csv": "a6051f8852cd3f03b1f9b661254580e15598be0b558802554657433af7d13ac5"
+  },
+  "sha256": "e39b39f1cf43640db105eb263f88299b2277b778548cf6bc613818f581c85879",
+  "trials_sha256": "78e6e8d65b699765b88d0c765ea9e9c75c207df11fd0067fb07c5cc2b95778d1",
+  "draws_sha256": "0acf85eeb821164ff76076f0319f8bb5cb78659ca0a6ea4c3f2d00c2d92d4b16"
+}

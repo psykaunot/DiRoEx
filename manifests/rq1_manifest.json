@@ -1,0 +1,12 @@
+{
+  "references": {
+    "table8.csv": "d37b740549d9edb9ce4c4b2f3abe0681c88c89ea2db0e0b4246f0a0e392cc0cf",
+    "s10.csv": "dbc84275bc3a3670468920de799af7dcfa4c0267662af23d76e28a51d38e7c6b",
+    "s10_groups.csv": "c8d6e755d92f7789ea59eab6c7046f2739dd5fd774cf57cb096634fce2ee4467"
+  },
+  "verdicts_sha256": "485c6207967815871f749884c44bd520b9bd4dbc907c03541bcef1b0e1b3919c",
+  "sources": {
+    "generation_inputs_manifest.json": "e10053c87241f0cbaa3f95b46cc56cf9114b7340652c230affc291ac7b11792a",
+    "replay_manifest.json": "df9a6f86a17bb15b489587c747222a00661f8fa0e516cccb7b719665b1be6edb"
+  }
+}

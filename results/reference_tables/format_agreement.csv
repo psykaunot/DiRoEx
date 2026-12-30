@@ -1,0 +1,13 @@
+seed,arm,kind,n,disagreements,bf16_like_nf4,bf16_like_vllm,changed_agreements
+42,context,failure_inserted,117,0,0,0,0
+42,context,failure_removed,66,0,0,0,0
+42,steps,failure_inserted,117,39,0,39,0
+42,steps,failure_removed,66,54,0,54,0
+43,context,failure_inserted,117,0,0,0,0
+43,context,failure_removed,66,0,0,0,0
+43,steps,failure_inserted,117,93,1,92,0
+43,steps,failure_removed,66,53,0,53,0
+44,context,failure_inserted,117,3,0,3,0
+44,context,failure_removed,66,6,0,6,0
+44,steps,failure_inserted,117,43,0,43,0
+44,steps,failure_removed,66,61,0,61,0

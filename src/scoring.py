@@ -195,6 +195,41 @@ def label(text,mode):
     return polarity(PREFIX.sub('',text) if mode=='prefix_only' else text)
 
 
+def revised_polarity(text):
+    """Exploratory RQ2 rule, Supplementary Section S5.1."""
+    heading = re.compile(
+        r'^\W*(?:execution |action )?failures? '
+        r'(?:details|metrics|check|analysis|summary)\W*$', re.I)
+    body = '\n'.join(
+        line for line in text.split('\n')
+        if not heading.match(line.replace('*', '').replace('#', '').strip()))
+    return segment_polarity(body)
+
+
+def segment_polarity(text):
+    text = re.sub(
+        r'^[\s*#]*(?:question|q)[\s*]*:[\s*]*'
+        r'were there any execution failures\?[\s*]*'
+        r'(?:(?:answer|a)[\s*]*:[\s*]*)?', '', text, flags=re.I)
+    for segment in re.split(r'(?<=[.!?:])\s|\n', text.replace('**', '').replace(chr(96), '')):
+        segment = re.sub(r'^\s*(?:[-*#>]|\d+\.)*\s*', '', segment).strip()
+        segment = re.sub(
+            r'^(?:answer|final answer|conclusion|execution failures?'
+            r'(?: metrics| details| check)?)\s*:\s*', '', segment, flags=re.I)
+        if not segment or re.match(r'if |collision|emergency', segment, re.I):
+            continue
+        if not re.match(r'(yes|no)\b', segment, re.I) and re.search(
+                r'\b(?:if|whether|determine|identify|asks?|potential|analy[sz]e|question)\b'
+                r'|were there any|:\s*\**$', segment, re.I):
+            continue
+        if re.match(r'yes\b[^.]*\bno (?:execution )?failures', segment, re.I):
+            return 'no'
+        verdict = label(segment, 'prefix_only')
+        if verdict != 'unclear':
+            return verdict
+    return 'unclear'
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument('command', choices=['validate', 'score'])

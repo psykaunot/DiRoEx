@@ -1,0 +1,5 @@
+arm,group,logs,detections,answers
+qwen,all_shortened,66,0,594
+qwen,at_least_one_full,8,14,72
+llama,all_shortened,66,79,594
+llama,at_least_one_full,8,35,72

@@ -1,0 +1,29 @@
+model,subset,effect,n,before,after,gains,losses,p,holm
+qwen4,positive,full vs reduced chronological,43,0,42,42,0,4.547473508864641e-13,1.1368683772161603e-11
+qwen4,positive,full vs reduced back,43,1,43,42,0,4.547473508864641e-13,1.1368683772161603e-11
+qwen4,positive,last vs in place reduced,43,0,1,1,0,1,1
+qwen4,positive,last vs in place full_target,43,42,43,1,0,1,1
+qwen4,positive,without_diagnostics,43,42,1,0,41,9.094947017729282e-13,2.000888343900442e-11
+qwen4,positive,reduced_plus_diagnostics,43,0,32,32,0,4.656612873077393e-10,8.381903171539307e-09
+qwen4,negative,full vs reduced chronological,43,0,0,0,0,1,1
+qwen4,negative,full vs reduced back,43,0,0,0,0,1,1
+qwen4,negative,last vs in place reduced,43,0,0,0,0,1,1
+qwen4,negative,last vs in place full_target,43,0,0,0,0,1,1
+qwen4,negative,without_diagnostics,43,0,0,0,0,1,1
+qwen4,negative,reduced_plus_diagnostics,43,0,0,0,0,1,1
+llama1,positive,full vs reduced chronological,43,0,1,1,0,1,1
+llama1,positive,full vs reduced back,43,0,43,43,0,2.2737367544323206e-13,6.366462912410498e-12
+llama1,positive,last vs in place reduced,43,0,0,0,0,1,1
+llama1,positive,last vs in place full_target,43,1,43,42,0,4.547473508864641e-13,1.1368683772161603e-11
+llama1,positive,without_diagnostics,43,43,0,0,43,2.2737367544323206e-13,6.366462912410498e-12
+llama1,positive,reduced_plus_diagnostics,43,0,43,43,0,2.2737367544323206e-13,6.366462912410498e-12
+llama1,negative,full vs reduced chronological,43,0,0,0,0,1,1
+llama1,negative,full vs reduced back,43,0,0,0,0,1,1
+llama1,negative,last vs in place reduced,43,0,0,0,0,1,1
+llama1,negative,last vs in place full_target,43,0,0,0,0,1,1
+llama1,negative,without_diagnostics,43,0,0,0,0,1,1
+llama1,negative,reduced_plus_diagnostics,43,0,0,0,0,1,1
+llama1,prompt,75% example_no_rate,86,36,0,0,36,2.9103830456733704e-11,6.111804395914078e-10
+llama1,prompt,75% example_25,86,36,0,0,36,2.9103830456733704e-11,6.111804395914078e-10
+llama1,prompt,25% example_no_rate,86,0,0,0,0,1,1
+llama1,prompt,25% example_25,86,0,36,36,0,2.9103830456733704e-11,6.111804395914078e-10

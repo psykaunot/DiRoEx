@@ -20,3 +20,6 @@ diroex = "src"
 
 [tool.setuptools.package-data]
 "*" = ["*.json", "*.txt", "*.sh", "*.md"]
+
+[project.optional-dependencies]
+rq2 = ["numpy>=1.26.4"]

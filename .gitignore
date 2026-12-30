@@ -17,3 +17,7 @@ external_artifacts/
 plots/
 generation_inputs_preview/
 score_replay_preview/
+
+/data/annotations/
+/manifests/annotation_export.json
+/src/annotations.py

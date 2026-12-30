@@ -5,9 +5,10 @@
     {
       "source": "v3/eval_v3_20261019/answer_scoring.py",
       "destination": "src/scoring.py",
-      "sha256": "0e6f74113513e685280743bca38ecf5deee98826026f001a67c5129eee212b16",
+      "sha256": "cd085fea95e13a1c78e5a0cc83568ec912fb995ed704d4981b03c3d38445ebfb",
       "source_sha256": "f1e103d2a3a8fe4dc8815ed3dbf56f8c1a0ce1742e03200253e695c80e6f4b7c",
-      "transformation": "DiRoEx portability refactor; preserved prompt/scoring rules and moved reusable production helpers"
+      "transformation": "DiRoEx portability refactor; preserved prompt/scoring rules and moved reusable production helpers; added separate revised RQ2 reader (S5.1)",
+      "original_import_sha256": "0e6f74113513e685280743bca38ecf5deee98826026f001a67c5129eee212b16"
     },
     {
       "source": "v3/eval_v3_20261019/tokenizer_manifest.json",

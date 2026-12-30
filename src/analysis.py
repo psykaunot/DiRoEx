@@ -4,10 +4,10 @@ import csv
 import hashlib
 import json
 import random
-import re
 from collections import defaultdict
 from pathlib import Path
 from diroex.scoring import judged
+from diroex.pairs import TEACHER_PREFIX
 from diroex.data import unpack
 
 STUDENTS = ('qwen06', 'qwen17', 'qwen4', 'falcon05', 'falcon15',
@@ -92,7 +92,6 @@ def compare(reference, actual):
 def replay_tables(inputs, output):
     ROOT, OUT = Path(inputs), Path(output)
     OUT.mkdir(parents=True, exist_ok=True)
-    PREFIX = re.compile(r'^\s*(?:ANSWER:\s*)+', re.IGNORECASE)
     DRAWS, rng = 2000, random.Random(20261102)
     load = lambda f: {r['id']: r for r in map(json.loads, (ROOT/f).open())}
     main = {**load('injections.jsonl'), **load('injections_stale.jsonl')}
@@ -116,7 +115,7 @@ def replay_tables(inputs, output):
     def answers(arm, part, name):
         path = ROOT/arm/part/name/'answers.jsonl'
         strip = name == 'teacher'
-        return {r['id']: (PREFIX.sub('', r['answer']).strip() if strip else r['answer']) for r in map(json.loads, path.open())}
+        return {r['id']: (TEACHER_PREFIX.sub('', r['answer']).strip() if strip else r['answer']) for r in map(json.loads, path.open())}
 
 
     def reported(v):
@@ -223,7 +222,7 @@ def replay_results(root, output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=['replay', 'tables'])
+    parser.add_argument('command', choices=['replay', 'tables', 'rq1', 'rq2', 'rq3', 'seeds', 'format', 'controls'])
     parser.add_argument('--root', type=Path, default=Path('.'))
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
@@ -231,6 +230,30 @@ def main():
     root = args.root.resolve()
     if args.command == 'replay':
         replay_results(root, output)
+    elif args.command == 'controls':
+        from diroex.controls import controls
+        verify(root)
+        controls(root, output)
+    elif args.command == 'format':
+        from diroex.format import comparison
+        verify(root)
+        comparison(root, output)
+    elif args.command == 'rq1':
+        from diroex.rq1 import evidence
+        verify(root)
+        evidence(root, output, STUDENTS)
+    elif args.command == 'rq3':
+        from diroex.rq3 import presentation
+        verify(root)
+        presentation(root, output, STUDENTS)
+    elif args.command == 'seeds':
+        from diroex.seeds import repetitions
+        verify(root)
+        repetitions(root, output)
+    elif args.command == 'rq2':
+        from diroex.rq2 import comparison
+        verify(root)
+        comparison(root, output, STUDENTS)
     else:
         write_tables(root, output)
 

@@ -1,0 +1,6 @@
+model,arm,base,seed42,seed43,seed44
+falcon3,qwen,73,26,21,26
+falcon3,llama,73,38,55,48
+qwen17,qwen,54,27,27,27
+llama1,llama,3,1,24,17
+qwen06,qwen,20,27,26,25
